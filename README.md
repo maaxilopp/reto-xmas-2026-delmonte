@@ -19,7 +19,7 @@ Proyecto del Reto Xmas de la Universidad Católica del Uruguay - Diciembre de 20
 
 ## Descripción del proyecto
 
-La herrería hace trabajos a medida (portones, rejas, escaleras, barandas, aleros) y el cuello de botella de su trabajo es el presupuesto: las horas de mano de obra de cada obra las estimaba el dueño por experiencia. El objetivo del sistema es estimarlas de forma **transparente**, explicando de dónde sale cada hora, para que esa tarea se pueda delegar en la persona que cotiza los materiales.
+La herrería hace trabajos a medida (portones, rejas, escaleras, barandas, aleros) y el cuello de botella de su trabajo es el presupuesto: las horas de mano de obra de cada obra las estimaba el dueño por experiencia. El objetivo del sistema es estimarlas de forma transparente, explicando de dónde sale cada hora, para que esa tarea se pueda delegar en la persona que cotiza los materiales.
 
 El sistema está dividido en tres servicios que se comunican por HTTP:
 
@@ -40,16 +40,16 @@ El frontend no forma parte de este repositorio: consume la API del backend.
 
 ### Funcionalidades
 
-- **Cálculos y sus ítems:** crear el cálculo de una obra y cargar cada trabajo con su tipo, medidas, cantidad y características (movimiento, tipo de hoja, proceso de soldadura, etc.).
-- **Estimación por reglas:** cada tarea (corte, soldadura, pulido, pintura, herrajes, colocación, traslado) se calcula con la fórmula `H = (T + Q·C)·F`, separada por rol (oficial, medio oficial y peón), con un margen de error y la explicación de cada fila.
+- **Cálculos y sus ítems:** crear el cálculo de una obra y cargar cada trabajo con su tipo, medidas, cantidad y características
+- **Estimación por reglas:** cada tarea que involucra una obra se calcula con una formula, con un posible margen de error y la explicación de cada fila.
 - **Corrección con k-NN:** si hay al menos 3 obras terminadas del mismo tipo, el módulo de IA ajusta las horas de las reglas con lo que pasó en las obras más parecidas, tarea por tarea. Si no hay con qué comparar, se queda con las reglas y avisa por qué.
 - **Flujo de la cotización:** en cotización, aprobado, en curso, terminado o rechazado. Se puede ajustar a mano el total de horas dejando el motivo.
 - **Horas reales:** al terminar la obra se registran las horas reales por tarea y rol, y se calcula el desvío contra lo estimado.
 - **Registro por audio:** el navegador transcribe un audio del taller y el backend saca de ese texto las tareas, roles y horas, que se confirman en pantalla antes de guardarse.
-- **Obras históricas:** importar obras anteriores y estimarlas con las reglas de hoy (estimación retroactiva), que es lo que usa el k-NN para comparar.
+- **Obras históricas:** importar obras anteriores y estimarlas con las reglas de hoy, que es lo que usa el k-NN para comparar.
 - **Catálogos:** materiales con precio y peso por metro, reglas de tiempo, tipos de trabajo, subcategorías, tareas y roles.
 - **Archivos adjuntos:** planos, fotos y planillas de cada obra en un bucket S3, con links de descarga firmados.
-- **Usuarios:** login con cédula y contraseña (JWT con refresh), administradores y cambio de contraseña.
+- **Usuarios:** login con cédula y contraseña, administradores y cambio de contraseña.
 
 ### Implementación
 
@@ -166,4 +166,4 @@ cd ai-prediction-core
 uv run python -m app.evaluacion.evaluar
 ```
 
-Compara el error de las reglas solas, del factor del ítem y del factor por tarea sobre el historial ficticio, escondiendo cada obra y estimándola con las demás (leave-one-out).
+Compara el error de las reglas solas, del factor del ítem y del factor por tarea sobre el historial ficticio, escondiendo cada obra y estimándola con las demás
