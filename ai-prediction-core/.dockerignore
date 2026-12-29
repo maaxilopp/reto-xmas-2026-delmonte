@@ -1,0 +1,6 @@
+.venv
+.git
+.env
+.github
+k8s
+__pycache__

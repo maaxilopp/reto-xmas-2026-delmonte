@@ -1,0 +1,9185 @@
+[
+ {
+  "item": {
+   "id": 1,
+   "calculo_id": 1,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 1",
+   "cantidad": 4,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 4.36,
+   "alto_m": 1.63,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 723.2,
+   "uniones": 128,
+   "metros_perfil": 296.3,
+   "n_cortes": 143
+  },
+  "horas_reglas": 102.44,
+  "horas_reales": 112.8,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 2,
+   "calculo_id": 1,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 2",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 4.31,
+   "alto_m": 2.16,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": true
+   },
+   "peso_kg": 256.2,
+   "uniones": 49,
+   "metros_perfil": 88.1,
+   "n_cortes": 52
+  },
+  "horas_reglas": 30.93,
+  "horas_reales": 29.82,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 3,
+   "calculo_id": 2,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 3",
+   "cantidad": 4,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 2.84,
+   "alto_m": 2.35,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 630.2,
+   "uniones": 131,
+   "metros_perfil": 252.8,
+   "metros_soldadura": 24.8
+  },
+  "horas_reglas": 74.59,
+  "horas_reales": 93.91,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 9.19,
+    "horas_reglas": 8.52
+   },
+   "armado_soldadura": {
+    "horas_reales": 42.75,
+    "horas_reglas": 28.42
+   },
+   "pulido": {
+    "horas_reales": 13.72,
+    "horas_reglas": 8.52
+   },
+   "pintura": {
+    "horas_reales": 3.31,
+    "horas_reglas": 8.52
+   },
+   "colocacion": {
+    "horas_reales": 21.27,
+    "horas_reglas": 17.05
+   },
+   "herrajes": {
+    "horas_reales": 3.67,
+    "horas_reglas": 3.55
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 4,
+   "calculo_id": 3,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 4",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": false,
+   "ancho_m": 2.05,
+   "alto_m": 2.18,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": true
+   },
+   "peso_kg": 92.6,
+   "uniones": 23,
+   "metros_perfil": 26.9,
+   "metros_soldadura": 6.8
+  },
+  "horas_reglas": 21.33,
+  "horas_reales": 23.74,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 5,
+   "calculo_id": 3,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 5",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": false,
+   "ancho_m": 5.33,
+   "alto_m": 1.85,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "celosia",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": true
+   },
+   "peso_kg": 266.6,
+   "uniones": 38,
+   "metros_soldadura": 9.5,
+   "n_cortes": 32
+  },
+  "horas_reglas": 42.36,
+  "horas_reales": 51.88,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.8,
+    "horas_reglas": 6.27
+   },
+   "armado_soldadura": {
+    "horas_reales": 28.0,
+    "horas_reglas": 20.92
+   },
+   "pulido": {
+    "horas_reales": 8.97,
+    "horas_reglas": 6.27
+   },
+   "pintura": {
+    "horas_reales": 6.41,
+    "horas_reglas": 6.27
+   },
+   "herrajes": {
+    "horas_reales": 2.7,
+    "horas_reglas": 2.61
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 6,
+   "calculo_id": 3,
+   "nro_item": 3,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 6",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.27,
+   "anclajes": 12,
+   "ancho_m": 2.24,
+   "alto_m": 1.65,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 78.6,
+   "uniones": 17,
+   "metros_perfil": 20.3,
+   "metros_soldadura": 3.8
+  },
+  "horas_reglas": 11.97,
+  "horas_reales": 13.16,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.23,
+    "horas_reglas": 1.37
+   },
+   "armado_soldadura": {
+    "horas_reales": 4.84,
+    "horas_reglas": 4.56
+   },
+   "pulido": {
+    "horas_reales": 1.43,
+    "horas_reglas": 1.37
+   },
+   "pintura": {
+    "horas_reales": 1.27,
+    "horas_reglas": 1.37
+   },
+   "colocacion": {
+    "horas_reales": 3.83,
+    "horas_reglas": 2.74
+   },
+   "herrajes": {
+    "horas_reales": 0.56,
+    "horas_reglas": 0.57
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 7,
+   "calculo_id": 4,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 7",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "ancho_m": 5.5,
+   "alto_m": 1.66,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "celosia",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": true,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 497.1,
+   "uniones": 71,
+   "metros_perfil": 129.0,
+   "metros_soldadura": 12.4
+  },
+  "horas_reglas": 54.7,
+  "horas_reales": 74.55,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 8,
+   "calculo_id": 4,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 8",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": false,
+   "ancho_m": 4.17,
+   "alto_m": 2.2,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": true
+   },
+   "peso_kg": 366.4,
+   "uniones": 80,
+   "metros_perfil": 114.9
+  },
+  "horas_reglas": 54.94,
+  "horas_reales": 54.54,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 7.53,
+    "horas_reglas": 8.14
+   },
+   "armado_soldadura": {
+    "horas_reales": 28.29,
+    "horas_reglas": 27.13
+   },
+   "pulido": {
+    "horas_reales": 7.7,
+    "horas_reglas": 8.14
+   },
+   "pintura": {
+    "horas_reales": 7.48,
+    "horas_reglas": 8.14
+   },
+   "herrajes": {
+    "horas_reales": 3.54,
+    "horas_reglas": 3.39
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 9,
+   "calculo_id": 4,
+   "nro_item": 3,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 9",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 2.04,
+   "alto_m": 2.1,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 120.6,
+   "uniones": 18,
+   "metros_perfil": 32.1,
+   "metros_soldadura": 3.1,
+   "n_cortes": 19
+  },
+  "horas_reglas": 15.85,
+  "horas_reales": 16.96,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.0,
+    "horas_reglas": 1.81
+   },
+   "armado_soldadura": {
+    "horas_reales": 6.47,
+    "horas_reglas": 6.04
+   },
+   "pulido": {
+    "horas_reales": 2.05,
+    "horas_reglas": 1.81
+   },
+   "pintura": {
+    "horas_reales": 1.82,
+    "horas_reglas": 1.81
+   },
+   "colocacion": {
+    "horas_reales": 3.79,
+    "horas_reglas": 3.62
+   },
+   "herrajes": {
+    "horas_reales": 0.83,
+    "horas_reglas": 0.75
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 10,
+   "calculo_id": 5,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 10",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.72,
+   "anclajes": 9,
+   "ancho_m": 3.0,
+   "alto_m": 2.33,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": true,
+    "chapa_doble": true
+   },
+   "peso_kg": 177.0,
+   "uniones": 36,
+   "metros_perfil": 50.8,
+   "n_cortes": 29
+  },
+  "horas_reglas": 23.97,
+  "horas_reales": 27.91,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 11,
+   "calculo_id": 6,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 11",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 5.0,
+   "alto_m": 2.34,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 227.4,
+   "uniones": 36,
+   "metros_perfil": 85.3,
+   "metros_soldadura": 9.7
+  },
+  "horas_reglas": 49.53,
+  "horas_reales": 53.29,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 12,
+   "calculo_id": 7,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 12",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": false,
+   "ancho_m": 3.12,
+   "alto_m": 2.11,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "francesa",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 181.8,
+   "uniones": 38,
+   "metros_perfil": 57.5,
+   "metros_soldadura": 5.9,
+   "n_cortes": 35
+  },
+  "horas_reglas": 29.57,
+  "horas_reales": 36.28,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 13,
+   "calculo_id": 7,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 13",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 3.26,
+   "alto_m": 2.28,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 192.5,
+   "uniones": 33,
+   "metros_perfil": 80.8,
+   "metros_soldadura": 6.8,
+   "n_cortes": 28
+  },
+  "horas_reglas": 32.89,
+  "horas_reales": 36.29,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 14,
+   "calculo_id": 7,
+   "nro_item": 3,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 14",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.82,
+   "anclajes": 3,
+   "ancho_m": 5.27,
+   "alto_m": 2.2,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": true,
+    "automatizacion_por_herreria": true
+   },
+   "peso_kg": 332.1,
+   "uniones": 56,
+   "metros_perfil": 93.9,
+   "metros_soldadura": 15.8
+  },
+  "horas_reglas": 37.78,
+  "horas_reales": 44.26,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 15,
+   "calculo_id": 8,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 15",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 4.38,
+   "alto_m": 2.36,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 485.4,
+   "uniones": 108,
+   "metros_perfil": 130.4,
+   "metros_soldadura": 28.4,
+   "n_cortes": 98
+  },
+  "horas_reglas": 61.22,
+  "horas_reales": 70.6,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 6.21,
+    "horas_reglas": 7.0
+   },
+   "armado_soldadura": {
+    "horas_reales": 29.03,
+    "horas_reglas": 23.32
+   },
+   "pulido": {
+    "horas_reales": 7.03,
+    "horas_reglas": 7.0
+   },
+   "pintura": {
+    "horas_reales": 6.28,
+    "horas_reglas": 7.0
+   },
+   "colocacion": {
+    "horas_reales": 19.12,
+    "horas_reglas": 13.99
+   },
+   "herrajes": {
+    "horas_reales": 2.93,
+    "horas_reglas": 2.92
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 16,
+   "calculo_id": 8,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 16",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 3.56,
+   "alto_m": 2.22,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 152.2,
+   "uniones": 30,
+   "metros_perfil": 43.4,
+   "metros_soldadura": 8.8,
+   "n_cortes": 32
+  },
+  "horas_reglas": 22.7,
+  "horas_reales": 26.41,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.76,
+    "horas_reglas": 2.59
+   },
+   "armado_soldadura": {
+    "horas_reales": 10.39,
+    "horas_reglas": 8.65
+   },
+   "pulido": {
+    "horas_reales": 2.52,
+    "horas_reglas": 2.59
+   },
+   "pintura": {
+    "horas_reales": 2.63,
+    "horas_reglas": 2.59
+   },
+   "colocacion": {
+    "horas_reales": 6.96,
+    "horas_reglas": 5.19
+   },
+   "herrajes": {
+    "horas_reales": 1.15,
+    "horas_reglas": 1.08
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 17,
+   "calculo_id": 9,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 17",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 2.54,
+   "alto_m": 1.97,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 109.4,
+   "uniones": 15,
+   "metros_perfil": 38.5,
+   "metros_soldadura": 3.3,
+   "n_cortes": 12
+  },
+  "horas_reglas": 15.31,
+  "horas_reales": 19.02,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.77,
+    "horas_reglas": 1.75
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.42,
+    "horas_reglas": 5.83
+   },
+   "pulido": {
+    "horas_reales": 2.8,
+    "horas_reglas": 1.75
+   },
+   "pintura": {
+    "horas_reales": 1.78,
+    "horas_reglas": 1.75
+   },
+   "colocacion": {
+    "horas_reales": 3.48,
+    "horas_reglas": 3.5
+   },
+   "herrajes": {
+    "horas_reales": 0.77,
+    "horas_reglas": 0.73
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 18,
+   "calculo_id": 9,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 18",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 5.11,
+   "alto_m": 1.73,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 203.4,
+   "uniones": 33,
+   "metros_perfil": 94.5,
+   "n_cortes": 36
+  },
+  "horas_reglas": 29.52,
+  "horas_reales": 30.31,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.41,
+    "horas_reglas": 3.37
+   },
+   "armado_soldadura": {
+    "horas_reales": 11.47,
+    "horas_reglas": 11.25
+   },
+   "pulido": {
+    "horas_reales": 3.3,
+    "horas_reglas": 3.37
+   },
+   "pintura": {
+    "horas_reales": 3.78,
+    "horas_reglas": 3.37
+   },
+   "colocacion": {
+    "horas_reales": 7.0,
+    "horas_reglas": 6.75
+   },
+   "herrajes": {
+    "horas_reales": 1.35,
+    "horas_reglas": 1.41
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 19,
+   "calculo_id": 10,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 19",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 2.61,
+   "alto_m": 1.74,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 106.2,
+   "uniones": 17,
+   "metros_perfil": 41.9
+  },
+  "horas_reglas": 16.62,
+  "horas_reales": 17.11,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.07,
+    "horas_reglas": 2.89
+   },
+   "armado_soldadura": {
+    "horas_reales": 9.9,
+    "horas_reglas": 9.64
+   },
+   "pulido": {
+    "horas_reales": 2.95,
+    "horas_reglas": 2.89
+   },
+   "herrajes": {
+    "horas_reales": 1.19,
+    "horas_reglas": 1.2
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 20,
+   "calculo_id": 10,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 20",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "ancho_m": 4.88,
+   "alto_m": 1.99,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 213.9,
+   "uniones": 41,
+   "metros_perfil": 86.0,
+   "metros_soldadura": 8.4,
+   "n_cortes": 38
+  },
+  "horas_reglas": 27.31,
+  "horas_reales": 31.33,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 21,
+   "calculo_id": 10,
+   "nro_item": 3,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 21",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 5.33,
+   "alto_m": 1.84,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": true
+   },
+   "peso_kg": 280.0,
+   "uniones": 49,
+   "metros_soldadura": 13.7,
+   "n_cortes": 56
+  },
+  "horas_reglas": 32.42,
+  "horas_reales": 32.29,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.12,
+    "horas_reglas": 3.71
+   },
+   "armado_soldadura": {
+    "horas_reales": 11.44,
+    "horas_reglas": 12.35
+   },
+   "pulido": {
+    "horas_reales": 3.76,
+    "horas_reglas": 3.71
+   },
+   "pintura": {
+    "horas_reales": 3.74,
+    "horas_reglas": 3.71
+   },
+   "colocacion": {
+    "horas_reales": 7.57,
+    "horas_reglas": 7.41
+   },
+   "herrajes": {
+    "horas_reales": 1.66,
+    "horas_reglas": 1.54
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 22,
+   "calculo_id": 11,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 22",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.45,
+   "anclajes": 11,
+   "ancho_m": 5.16,
+   "alto_m": 1.78,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 203.3,
+   "uniones": 34,
+   "metros_perfil": 63.2,
+   "n_cortes": 30
+  },
+  "horas_reglas": 30.55,
+  "horas_reales": 32.81,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 23,
+   "calculo_id": 11,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 23",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "ancho_m": 3.7,
+   "alto_m": 2.04,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "francesa",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": true
+   },
+   "peso_kg": 202.4,
+   "uniones": 34,
+   "metros_perfil": 55.5,
+   "metros_soldadura": 7.3
+  },
+  "horas_reglas": 25.64,
+  "horas_reales": 30.24,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.02,
+    "horas_reglas": 2.93
+   },
+   "armado_soldadura": {
+    "horas_reales": 12.3,
+    "horas_reglas": 9.77
+   },
+   "pulido": {
+    "horas_reales": 3.18,
+    "horas_reglas": 2.93
+   },
+   "pintura": {
+    "horas_reales": 2.67,
+    "horas_reglas": 2.93
+   },
+   "colocacion": {
+    "horas_reales": 7.74,
+    "horas_reglas": 5.86
+   },
+   "herrajes": {
+    "horas_reales": 1.33,
+    "horas_reglas": 1.22
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 24,
+   "calculo_id": 11,
+   "nro_item": 3,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 24",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "ancho_m": 3.88,
+   "alto_m": 2.12,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 234.5,
+   "uniones": 43,
+   "metros_perfil": 83.3
+  },
+  "horas_reglas": 27.68,
+  "horas_reales": 31.4,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.31,
+    "horas_reglas": 3.57
+   },
+   "armado_soldadura": {
+    "horas_reales": 14.33,
+    "horas_reglas": 11.9
+   },
+   "pulido": {
+    "horas_reales": 3.36,
+    "horas_reglas": 3.57
+   },
+   "colocacion": {
+    "horas_reales": 8.94,
+    "horas_reglas": 7.14
+   },
+   "herrajes": {
+    "horas_reales": 1.46,
+    "horas_reglas": 1.49
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 25,
+   "calculo_id": 12,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 25",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.31,
+   "anclajes": 9,
+   "ancho_m": 4.5,
+   "alto_m": 2.21,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 193.7,
+   "uniones": 32,
+   "metros_perfil": 53.8
+  },
+  "horas_reglas": 32.84,
+  "horas_reales": 40.85,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.82,
+    "horas_reglas": 3.75
+   },
+   "armado_soldadura": {
+    "horas_reales": 14.67,
+    "horas_reglas": 12.51
+   },
+   "pulido": {
+    "horas_reales": 5.34,
+    "horas_reglas": 3.75
+   },
+   "pintura": {
+    "horas_reales": 3.63,
+    "horas_reglas": 3.75
+   },
+   "colocacion": {
+    "horas_reales": 11.62,
+    "horas_reglas": 7.51
+   },
+   "herrajes": {
+    "horas_reales": 1.77,
+    "horas_reglas": 1.56
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 26,
+   "calculo_id": 12,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 26",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "ancho_m": 5.46,
+   "alto_m": 1.82,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 217.8,
+   "uniones": 44,
+   "metros_perfil": 68.6
+  },
+  "horas_reglas": 32.81,
+  "horas_reales": 38.03,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 27,
+   "calculo_id": 13,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 27",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "ancho_m": 3.98,
+   "alto_m": 1.63,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 362.5,
+   "uniones": 89,
+   "metros_perfil": 158.4
+  },
+  "horas_reglas": 52.56,
+  "horas_reales": 60.88,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 28,
+   "calculo_id": 13,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 28",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.3,
+   "anclajes": 3,
+   "ancho_m": 5.04,
+   "alto_m": 2.16,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": true
+   },
+   "peso_kg": 292.2,
+   "uniones": 59,
+   "metros_soldadura": 13.6
+  },
+  "horas_reglas": 30.31,
+  "horas_reales": 33.72,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.2,
+    "horas_reglas": 3.46
+   },
+   "armado_soldadura": {
+    "horas_reales": 12.98,
+    "horas_reglas": 11.55
+   },
+   "pulido": {
+    "horas_reales": 3.7,
+    "horas_reglas": 3.46
+   },
+   "pintura": {
+    "horas_reales": 3.33,
+    "horas_reglas": 3.46
+   },
+   "colocacion": {
+    "horas_reales": 9.02,
+    "horas_reglas": 6.93
+   },
+   "herrajes": {
+    "horas_reales": 1.49,
+    "horas_reglas": 1.44
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 29,
+   "calculo_id": 14,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 29",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 3.2,
+   "alto_m": 2.37,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 153.4,
+   "uniones": 29
+  },
+  "horas_reglas": 25.75,
+  "horas_reales": 27.49,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 30,
+   "calculo_id": 15,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 30",
+   "cantidad": 4,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "ancho_m": 5.35,
+   "alto_m": 2.1,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 919.5,
+   "uniones": 136,
+   "metros_perfil": 346.5,
+   "metros_soldadura": 24.5
+  },
+  "horas_reglas": 118.92,
+  "horas_reales": 144.21,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 31,
+   "calculo_id": 15,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 31",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "puntos",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 3.46,
+   "alto_m": 2.23,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 352.7,
+   "uniones": 59,
+   "metros_perfil": 128.6,
+   "metros_soldadura": 13.0
+  },
+  "horas_reglas": 61.19,
+  "horas_reales": 72.07,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 7.97,
+    "horas_reglas": 7.89
+   },
+   "armado_soldadura": {
+    "horas_reales": 34.3,
+    "horas_reglas": 26.32
+   },
+   "pulido": {
+    "horas_reales": 9.54,
+    "horas_reglas": 7.89
+   },
+   "colocacion": {
+    "horas_reales": 16.93,
+    "horas_reglas": 15.79
+   },
+   "herrajes": {
+    "horas_reales": 3.33,
+    "horas_reglas": 3.29
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 32,
+   "calculo_id": 16,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 32",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 4.68,
+   "alto_m": 2.19,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 261.2,
+   "uniones": 40,
+   "metros_perfil": 80.8,
+   "metros_soldadura": 7.7
+  },
+  "horas_reglas": 33.75,
+  "horas_reales": 46.01,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 33,
+   "calculo_id": 16,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 33",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 2.82,
+   "alto_m": 2.26,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 245.1,
+   "uniones": 37
+  },
+  "horas_reglas": 51.76,
+  "horas_reales": 61.98,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 34,
+   "calculo_id": 17,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 34",
+   "cantidad": 4,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "ancho_m": 4.09,
+   "alto_m": 1.97,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 652.2,
+   "uniones": 106,
+   "metros_perfil": 225.9,
+   "n_cortes": 90
+  },
+  "horas_reglas": 74.83,
+  "horas_reales": 83.16,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 7.74,
+    "horas_reglas": 8.55
+   },
+   "armado_soldadura": {
+    "horas_reales": 33.62,
+    "horas_reglas": 28.51
+   },
+   "pulido": {
+    "horas_reales": 7.96,
+    "horas_reglas": 8.55
+   },
+   "pintura": {
+    "horas_reales": 9.1,
+    "horas_reglas": 8.55
+   },
+   "colocacion": {
+    "horas_reales": 20.89,
+    "horas_reglas": 17.1
+   },
+   "herrajes": {
+    "horas_reales": 3.85,
+    "horas_reglas": 3.56
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 35,
+   "calculo_id": 17,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 35",
+   "cantidad": 4,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 3.59,
+   "alto_m": 2.18,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 878.4,
+   "uniones": 209,
+   "metros_soldadura": 34.4,
+   "n_cortes": 235
+  },
+  "horas_reglas": 85.79,
+  "horas_reales": 82.76,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 36,
+   "calculo_id": 18,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 36",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 5.38,
+   "alto_m": 1.89,
+   "caracteristicas": {
+    "movimiento": "corredizo",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 510.2,
+   "uniones": 86,
+   "metros_perfil": 248.6,
+   "n_cortes": 75
+  },
+  "horas_reglas": 78.4,
+  "horas_reales": 93.16,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 9.43,
+    "horas_reglas": 8.96
+   },
+   "armado_soldadura": {
+    "horas_reales": 38.64,
+    "horas_reglas": 29.87
+   },
+   "pulido": {
+    "horas_reales": 11.01,
+    "horas_reglas": 8.96
+   },
+   "pintura": {
+    "horas_reales": 9.7,
+    "horas_reglas": 8.96
+   },
+   "colocacion": {
+    "horas_reales": 20.47,
+    "horas_reglas": 17.92
+   },
+   "herrajes": {
+    "horas_reales": 3.91,
+    "horas_reglas": 3.73
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 37,
+   "calculo_id": 18,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 37",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 4.38,
+   "alto_m": 2.31,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": true,
+    "automatizacion_por_herreria": true,
+    "chapa_doble": false
+   },
+   "peso_kg": 241.4,
+   "uniones": 45,
+   "metros_perfil": 94.8,
+   "metros_soldadura": 7.5,
+   "n_cortes": 41
+  },
+  "horas_reglas": 33.35,
+  "horas_reales": 36.5,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.42,
+    "horas_reglas": 3.81
+   },
+   "armado_soldadura": {
+    "horas_reales": 14.8,
+    "horas_reglas": 12.71
+   },
+   "pulido": {
+    "horas_reales": 4.07,
+    "horas_reglas": 3.81
+   },
+   "pintura": {
+    "horas_reales": 3.89,
+    "horas_reglas": 3.81
+   },
+   "colocacion": {
+    "horas_reales": 8.74,
+    "horas_reglas": 7.62
+   },
+   "herrajes": {
+    "horas_reales": 1.58,
+    "horas_reglas": 1.59
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 38,
+   "calculo_id": 19,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 38",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 4.23,
+   "alto_m": 2.13,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 252.7,
+   "uniones": 38,
+   "metros_perfil": 80.2,
+   "metros_soldadura": 9.7
+  },
+  "horas_reglas": 30.03,
+  "horas_reales": 30.64,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.24,
+    "horas_reglas": 3.43
+   },
+   "armado_soldadura": {
+    "horas_reales": 12.72,
+    "horas_reglas": 11.44
+   },
+   "pulido": {
+    "horas_reales": 3.1,
+    "horas_reglas": 3.43
+   },
+   "pintura": {
+    "horas_reales": 3.13,
+    "horas_reglas": 3.43
+   },
+   "colocacion": {
+    "horas_reales": 7.04,
+    "horas_reglas": 6.86
+   },
+   "herrajes": {
+    "horas_reales": 1.41,
+    "horas_reglas": 1.43
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 39,
+   "calculo_id": 19,
+   "nro_item": 2,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 39",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.29,
+   "anclajes": 10,
+   "ancho_m": 2.78,
+   "alto_m": 2.22,
+   "caracteristicas": {
+    "movimiento": "batiente",
+    "tipo_hoja": "francesa",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": true
+   },
+   "peso_kg": 127.2,
+   "uniones": 27,
+   "metros_perfil": 39.7
+  },
+  "horas_reglas": 18.29,
+  "horas_reales": 20.52,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 40,
+   "calculo_id": 20,
+   "nro_item": 1,
+   "tipo_trabajo": "porton",
+   "nombre": "Porton ficticio 40",
+   "cantidad": 2,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 3.81,
+   "alto_m": 1.65,
+   "caracteristicas": {
+    "movimiento": "basculante",
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "puerta_peatonal": false,
+    "automatizacion_por_herreria": false
+   },
+   "peso_kg": 313.1,
+   "uniones": 60,
+   "metros_perfil": 99.1,
+   "n_cortes": 69
+  },
+  "horas_reglas": 33.45,
+  "horas_reales": 38.3,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.96,
+    "horas_reglas": 3.82
+   },
+   "armado_soldadura": {
+    "horas_reales": 17.33,
+    "horas_reglas": 12.74
+   },
+   "pulido": {
+    "horas_reales": 3.15,
+    "horas_reglas": 3.82
+   },
+   "pintura": {
+    "horas_reales": 3.82,
+    "horas_reglas": 3.82
+   },
+   "colocacion": {
+    "horas_reales": 8.39,
+    "horas_reglas": 7.64
+   },
+   "herrajes": {
+    "horas_reales": 1.65,
+    "horas_reglas": 1.59
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 41,
+   "calculo_id": 20,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 41",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "ancho_m": 1.19,
+   "alto_m": 2.31,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": false,
+    "chapa_doble": true
+   },
+   "peso_kg": 61.9,
+   "uniones": 11,
+   "metros_perfil": 24.7,
+   "metros_soldadura": 3.2
+  },
+  "horas_reglas": 15.57,
+  "horas_reales": 15.49,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.64,
+    "horas_reglas": 1.78
+   },
+   "armado_soldadura": {
+    "horas_reales": 5.88,
+    "horas_reglas": 5.93
+   },
+   "pulido": {
+    "horas_reales": 1.71,
+    "horas_reglas": 1.78
+   },
+   "pintura": {
+    "horas_reales": 1.95,
+    "horas_reglas": 1.78
+   },
+   "colocacion": {
+    "horas_reales": 3.49,
+    "horas_reglas": 3.56
+   },
+   "herrajes": {
+    "horas_reales": 0.82,
+    "horas_reglas": 0.74
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 42,
+   "calculo_id": 20,
+   "nro_item": 3,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 42",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 0.89,
+   "alto_m": 2.27,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 77.9,
+   "uniones": 11,
+   "metros_soldadura": 3.0,
+   "n_cortes": 11
+  },
+  "horas_reglas": 28.76,
+  "horas_reales": 34.68,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 43,
+   "calculo_id": 21,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 43",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 1.03,
+   "alto_m": 2.1,
+   "cant_herrajes": 1,
+   "caracteristicas": {
+    "tipo_hoja": "francesa",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 51.0,
+   "uniones": 8,
+   "metros_perfil": 17.7,
+   "metros_soldadura": 2.1
+  },
+  "horas_reglas": 12.33,
+  "horas_reales": 13.59,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.38,
+    "horas_reglas": 1.41
+   },
+   "armado_soldadura": {
+    "horas_reales": 5.81,
+    "horas_reglas": 4.7
+   },
+   "pulido": {
+    "horas_reales": 1.54,
+    "horas_reglas": 1.41
+   },
+   "pintura": {
+    "horas_reales": 1.43,
+    "horas_reglas": 1.41
+   },
+   "colocacion": {
+    "horas_reales": 2.77,
+    "horas_reglas": 2.82
+   },
+   "herrajes": {
+    "horas_reales": 0.66,
+    "horas_reglas": 0.59
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 44,
+   "calculo_id": 22,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 44",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "ancho_m": 1.62,
+   "alto_m": 2.35,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "francesa",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 79.9,
+   "uniones": 18,
+   "metros_perfil": 32.6,
+   "metros_soldadura": 3.0
+  },
+  "horas_reglas": 26.43,
+  "horas_reales": 33.59,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.28,
+    "horas_reglas": 3.02
+   },
+   "armado_soldadura": {
+    "horas_reales": 15.74,
+    "horas_reglas": 10.07
+   },
+   "pulido": {
+    "horas_reales": 3.37,
+    "horas_reglas": 3.02
+   },
+   "pintura": {
+    "horas_reales": 2.83,
+    "horas_reglas": 3.02
+   },
+   "colocacion": {
+    "horas_reales": 6.65,
+    "horas_reglas": 6.04
+   },
+   "herrajes": {
+    "horas_reales": 1.72,
+    "horas_reglas": 1.26
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 45,
+   "calculo_id": 23,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 45",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 0.85,
+   "alto_m": 2.17,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": true,
+    "chapa_doble": false
+   },
+   "peso_kg": 98.2,
+   "uniones": 17,
+   "metros_soldadura": 3.6
+  },
+  "horas_reglas": 30.72,
+  "horas_reales": 31.42,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.23,
+    "horas_reglas": 3.51
+   },
+   "armado_soldadura": {
+    "horas_reales": 12.7,
+    "horas_reglas": 11.7
+   },
+   "pulido": {
+    "horas_reales": 3.42,
+    "horas_reglas": 3.51
+   },
+   "pintura": {
+    "horas_reales": 3.6,
+    "horas_reglas": 3.51
+   },
+   "colocacion": {
+    "horas_reales": 6.99,
+    "horas_reglas": 7.02
+   },
+   "herrajes": {
+    "horas_reales": 1.48,
+    "horas_reglas": 1.46
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 46,
+   "calculo_id": 23,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 46",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "ancho_m": 1.43,
+   "alto_m": 2.31,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": true,
+    "chapa_doble": false
+   },
+   "peso_kg": 82.3,
+   "uniones": 13,
+   "metros_perfil": 20.8,
+   "n_cortes": 14
+  },
+  "horas_reglas": 18.66,
+  "horas_reales": 19.74,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.1,
+    "horas_reglas": 2.13
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.61,
+    "horas_reglas": 7.11
+   },
+   "pulido": {
+    "horas_reales": 2.16,
+    "horas_reglas": 2.13
+   },
+   "pintura": {
+    "horas_reales": 2.21,
+    "horas_reglas": 2.13
+   },
+   "colocacion": {
+    "horas_reales": 3.66,
+    "horas_reglas": 4.27
+   },
+   "herrajes": {
+    "horas_reales": 1.0,
+    "horas_reglas": 0.89
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 47,
+   "calculo_id": 24,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 47",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": false,
+   "ancho_m": 0.92,
+   "alto_m": 2.15,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "celosia",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 51.8,
+   "uniones": 9,
+   "metros_perfil": 17.3,
+   "metros_soldadura": 2.1
+  },
+  "horas_reglas": 12.1,
+  "horas_reales": 12.23,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.89,
+    "horas_reglas": 1.79
+   },
+   "armado_soldadura": {
+    "horas_reales": 6.16,
+    "horas_reglas": 5.98
+   },
+   "pulido": {
+    "horas_reales": 1.65,
+    "horas_reglas": 1.79
+   },
+   "pintura": {
+    "horas_reales": 1.69,
+    "horas_reglas": 1.79
+   },
+   "herrajes": {
+    "horas_reales": 0.84,
+    "horas_reglas": 0.75
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 48,
+   "calculo_id": 24,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 48",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 1.07,
+   "alto_m": 2.39,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "francesa",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 189.1,
+   "uniones": 31,
+   "metros_soldadura": 7.5
+  },
+  "horas_reglas": 37.34,
+  "horas_reales": 38.6,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 49,
+   "calculo_id": 24,
+   "nro_item": 3,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 49",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 5.07,
+   "anclajes": 8,
+   "ancho_m": 1.71,
+   "alto_m": 2.05,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false,
+    "chapa_doble": false
+   },
+   "peso_kg": 135.7,
+   "uniones": 30,
+   "metros_soldadura": 7.7,
+   "n_cortes": 33
+  },
+  "horas_reglas": 35.23,
+  "horas_reales": 39.24,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 50,
+   "calculo_id": 25,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 50",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.23,
+   "anclajes": 11,
+   "ancho_m": 1.17,
+   "alto_m": 2.32,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": true,
+    "chapa_doble": true
+   },
+   "peso_kg": 120.7,
+   "uniones": 19,
+   "metros_soldadura": 5.6,
+   "n_cortes": 18
+  },
+  "horas_reglas": 28.83,
+  "horas_reales": 35.77,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.03,
+    "horas_reglas": 3.29
+   },
+   "armado_soldadura": {
+    "horas_reales": 14.9,
+    "horas_reglas": 10.98
+   },
+   "pulido": {
+    "horas_reales": 3.36,
+    "horas_reglas": 3.29
+   },
+   "pintura": {
+    "horas_reales": 2.97,
+    "horas_reglas": 3.29
+   },
+   "colocacion": {
+    "horas_reales": 9.57,
+    "horas_reglas": 6.59
+   },
+   "herrajes": {
+    "horas_reales": 1.94,
+    "horas_reglas": 1.37
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 51,
+   "calculo_id": 26,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 51",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "ancho_m": 1.65,
+   "alto_m": 2.1,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": true,
+    "chapa_doble": true
+   },
+   "peso_kg": 76.3,
+   "uniones": 16,
+   "metros_soldadura": 4.0,
+   "n_cortes": 16
+  },
+  "horas_reglas": 19.39,
+  "horas_reales": 20.63,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.95,
+    "horas_reglas": 2.22
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.93,
+    "horas_reglas": 7.39
+   },
+   "pulido": {
+    "horas_reales": 2.26,
+    "horas_reglas": 2.22
+   },
+   "pintura": {
+    "horas_reales": 2.22,
+    "horas_reglas": 2.22
+   },
+   "colocacion": {
+    "horas_reales": 4.18,
+    "horas_reglas": 4.43
+   },
+   "herrajes": {
+    "horas_reales": 1.09,
+    "horas_reglas": 0.92
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 52,
+   "calculo_id": 26,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 52",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 1.6,
+   "alto_m": 2.27,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": true
+   },
+   "peso_kg": 158.8,
+   "uniones": 34,
+   "metros_perfil": 49.4,
+   "metros_soldadura": 8.8,
+   "n_cortes": 38
+  },
+  "horas_reglas": 35.18,
+  "horas_reales": 42.55,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.45,
+    "horas_reglas": 5.21
+   },
+   "armado_soldadura": {
+    "horas_reales": 23.33,
+    "horas_reglas": 17.37
+   },
+   "pulido": {
+    "horas_reales": 6.39,
+    "horas_reglas": 5.21
+   },
+   "pintura": {
+    "horas_reales": 5.09,
+    "horas_reglas": 5.21
+   },
+   "herrajes": {
+    "horas_reales": 2.29,
+    "horas_reglas": 2.17
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 53,
+   "calculo_id": 27,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 53",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "ancho_m": 1.56,
+   "alto_m": 2.2,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false,
+    "chapa_doble": true
+   },
+   "peso_kg": 222.6,
+   "uniones": 47,
+   "metros_soldadura": 9.0,
+   "n_cortes": 53
+  },
+  "horas_reglas": 47.33,
+  "horas_reales": 52.44,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 6.18,
+    "horas_reglas": 6.11
+   },
+   "armado_soldadura": {
+    "horas_reales": 24.4,
+    "horas_reglas": 20.36
+   },
+   "pulido": {
+    "horas_reales": 6.16,
+    "horas_reglas": 6.11
+   },
+   "colocacion": {
+    "horas_reales": 12.57,
+    "horas_reglas": 12.21
+   },
+   "herrajes": {
+    "horas_reales": 3.13,
+    "horas_reglas": 2.54
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 54,
+   "calculo_id": 28,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 54",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 1.08,
+   "alto_m": 2.4,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": false,
+    "chapa_doble": true
+   },
+   "peso_kg": 201.1,
+   "uniones": 32,
+   "metros_perfil": 83.9
+  },
+  "horas_reglas": 37.73,
+  "horas_reales": 39.21,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 55,
+   "calculo_id": 28,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 55",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 5.36,
+   "anclajes": 12,
+   "ancho_m": 0.91,
+   "alto_m": 2.17,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "movimiento": "corrediza",
+    "pano_fijo": false
+   },
+   "peso_kg": 45.1,
+   "uniones": 9,
+   "metros_perfil": 13.6
+  },
+  "horas_reglas": 12.69,
+  "horas_reales": 13.44,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.29,
+    "horas_reglas": 1.45
+   },
+   "armado_soldadura": {
+    "horas_reales": 4.75,
+    "horas_reglas": 4.83
+   },
+   "pulido": {
+    "horas_reales": 1.47,
+    "horas_reglas": 1.45
+   },
+   "pintura": {
+    "horas_reales": 1.35,
+    "horas_reglas": 1.45
+   },
+   "colocacion": {
+    "horas_reales": 4.0,
+    "horas_reglas": 2.9
+   },
+   "herrajes": {
+    "horas_reales": 0.58,
+    "horas_reglas": 0.6
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 56,
+   "calculo_id": 29,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 56",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 2,
+   "ancho_m": 1.51,
+   "alto_m": 2.21,
+   "cant_herrajes": 1,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "movimiento": "corrediza",
+    "pano_fijo": false,
+    "chapa_doble": true
+   },
+   "peso_kg": 171.0,
+   "uniones": 34,
+   "metros_perfil": 63.1,
+   "metros_soldadura": 8.8,
+   "n_cortes": 36
+  },
+  "horas_reglas": 31.71,
+  "horas_reales": 35.4,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 57,
+   "calculo_id": 29,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 57",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.87,
+   "anclajes": 8,
+   "ancho_m": 1.62,
+   "alto_m": 2.38,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "celosia",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 79.6,
+   "uniones": 14,
+   "metros_perfil": 31.7,
+   "metros_soldadura": 2.5,
+   "n_cortes": 16
+  },
+  "horas_reglas": 21.15,
+  "horas_reales": 25.79,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.9,
+    "horas_reglas": 2.73
+   },
+   "armado_soldadura": {
+    "horas_reales": 11.79,
+    "horas_reglas": 9.1
+   },
+   "pulido": {
+    "horas_reales": 2.61,
+    "horas_reglas": 2.73
+   },
+   "colocacion": {
+    "horas_reales": 7.17,
+    "horas_reglas": 5.46
+   },
+   "herrajes": {
+    "horas_reales": 1.32,
+    "horas_reglas": 1.14
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 58,
+   "calculo_id": 29,
+   "nro_item": 3,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 58",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 1.45,
+   "alto_m": 2.35,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false,
+    "chapa_doble": true
+   },
+   "peso_kg": 87.2,
+   "uniones": 20,
+   "metros_perfil": 27.7,
+   "metros_soldadura": 5.2
+  },
+  "horas_reglas": 15.75,
+  "horas_reales": 17.93,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 59,
+   "calculo_id": 30,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 59",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": false,
+   "ancho_m": 1.25,
+   "alto_m": 2.26,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "movimiento": "corrediza",
+    "pano_fijo": true,
+    "chapa_doble": false
+   },
+   "peso_kg": 69.8,
+   "uniones": 13,
+   "metros_perfil": 20.2
+  },
+  "horas_reglas": 15.91,
+  "horas_reales": 16.49,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.31,
+    "horas_reglas": 2.36
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.72,
+    "horas_reglas": 7.86
+   },
+   "pulido": {
+    "horas_reales": 2.18,
+    "horas_reglas": 2.36
+   },
+   "pintura": {
+    "horas_reales": 2.21,
+    "horas_reglas": 2.36
+   },
+   "herrajes": {
+    "horas_reales": 1.07,
+    "horas_reglas": 0.98
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 60,
+   "calculo_id": 31,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 60",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "ancho_m": 1.38,
+   "alto_m": 2.23,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 66.8,
+   "uniones": 14,
+   "metros_perfil": 19.8,
+   "metros_soldadura": 4.0,
+   "n_cortes": 15
+  },
+  "horas_reglas": 22.94,
+  "horas_reales": 29.26,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 61,
+   "calculo_id": 31,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 61",
+   "cantidad": 3,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 1.25,
+   "alto_m": 2.28,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": true
+   },
+   "peso_kg": 165.7,
+   "uniones": 29,
+   "metros_perfil": 71.1,
+   "metros_soldadura": 6.3
+  },
+  "horas_reglas": 54.87,
+  "horas_reales": 65.14,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 6.82,
+    "horas_reglas": 6.27
+   },
+   "armado_soldadura": {
+    "horas_reales": 30.57,
+    "horas_reglas": 20.9
+   },
+   "pulido": {
+    "horas_reales": 8.38,
+    "horas_reglas": 6.27
+   },
+   "pintura": {
+    "horas_reales": 2.8,
+    "horas_reglas": 6.27
+   },
+   "colocacion": {
+    "horas_reales": 13.68,
+    "horas_reglas": 12.54
+   },
+   "herrajes": {
+    "horas_reales": 2.89,
+    "horas_reglas": 2.61
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 62,
+   "calculo_id": 32,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 62",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 1.79,
+   "alto_m": 2.37,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "movimiento": "corrediza",
+    "pano_fijo": true
+   },
+   "peso_kg": 103.4,
+   "uniones": 16,
+   "metros_perfil": 26.1,
+   "metros_soldadura": 3.4,
+   "n_cortes": 15
+  },
+  "horas_reglas": 22.29,
+  "horas_reales": 23.99,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.66,
+    "horas_reglas": 2.55
+   },
+   "armado_soldadura": {
+    "horas_reales": 11.48,
+    "horas_reglas": 8.49
+   },
+   "pulido": {
+    "horas_reales": 3.19,
+    "horas_reglas": 2.55
+   },
+   "pintura": {
+    "horas_reales": 0.98,
+    "horas_reglas": 2.55
+   },
+   "colocacion": {
+    "horas_reales": 4.62,
+    "horas_reglas": 5.09
+   },
+   "herrajes": {
+    "horas_reales": 1.06,
+    "horas_reglas": 1.06
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 63,
+   "calculo_id": 32,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 63",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 1.52,
+   "alto_m": 2.17,
+   "cant_herrajes": 1,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 63.5,
+   "uniones": 9,
+   "metros_soldadura": 2.2,
+   "n_cortes": 10
+  },
+  "horas_reglas": 17.44,
+  "horas_reales": 18.44,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.52,
+    "horas_reglas": 2.58
+   },
+   "armado_soldadura": {
+    "horas_reales": 10.42,
+    "horas_reglas": 8.61
+   },
+   "pulido": {
+    "horas_reales": 3.45,
+    "horas_reglas": 2.58
+   },
+   "pintura": {
+    "horas_reales": 0.97,
+    "horas_reglas": 2.58
+   },
+   "herrajes": {
+    "horas_reales": 1.08,
+    "horas_reglas": 1.08
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 64,
+   "calculo_id": 33,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 64",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 1.12,
+   "alto_m": 2.24,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 1,
+    "movimiento": "batiente",
+    "pano_fijo": false,
+    "chapa_doble": true
+   },
+   "peso_kg": 147.1,
+   "uniones": 30,
+   "metros_perfil": 69.3,
+   "metros_soldadura": 8.5
+  },
+  "horas_reglas": 38.31,
+  "horas_reales": 40.19,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.56,
+    "horas_reglas": 4.38
+   },
+   "armado_soldadura": {
+    "horas_reales": 16.78,
+    "horas_reglas": 14.59
+   },
+   "pulido": {
+    "horas_reales": 4.8,
+    "horas_reglas": 4.38
+   },
+   "pintura": {
+    "horas_reales": 4.21,
+    "horas_reglas": 4.38
+   },
+   "colocacion": {
+    "horas_reales": 8.88,
+    "horas_reglas": 8.76
+   },
+   "herrajes": {
+    "horas_reales": 1.96,
+    "horas_reglas": 1.82
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 65,
+   "calculo_id": 33,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 65",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 1.77,
+   "alto_m": 2.22,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 101.0,
+   "uniones": 15,
+   "metros_perfil": 46.2,
+   "n_cortes": 16
+  },
+  "horas_reglas": 18.26,
+  "horas_reales": 19.62,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 66,
+   "calculo_id": 34,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 66",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 1.04,
+   "alto_m": 2.24,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 1,
+    "movimiento": "corrediza",
+    "pano_fijo": false
+   },
+   "peso_kg": 101.1,
+   "uniones": 17,
+   "metros_perfil": 38.6,
+   "metros_soldadura": 4.8,
+   "n_cortes": 19
+  },
+  "horas_reglas": 24.63,
+  "horas_reales": 22.06,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.67,
+    "horas_reglas": 3.65
+   },
+   "armado_soldadura": {
+    "horas_reales": 11.42,
+    "horas_reglas": 12.16
+   },
+   "pulido": {
+    "horas_reales": 3.71,
+    "horas_reglas": 3.65
+   },
+   "pintura": {
+    "horas_reales": 1.54,
+    "horas_reglas": 3.65
+   },
+   "herrajes": {
+    "horas_reales": 1.72,
+    "horas_reglas": 1.52
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 67,
+   "calculo_id": 34,
+   "nro_item": 2,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 67",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 1.45,
+   "alto_m": 2.27,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 142.6,
+   "uniones": 23,
+   "n_cortes": 26
+  },
+  "horas_reglas": 33.5,
+  "horas_reales": 31.53,
+  "registro_completo": false,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.98,
+    "horas_reglas": 3.83
+   },
+   "armado_soldadura": {
+    "horas_reales": 14.5,
+    "horas_reglas": 12.76
+   },
+   "pintura": {
+    "horas_reales": 3.88,
+    "horas_reglas": 3.83
+   },
+   "colocacion": {
+    "horas_reales": 7.48,
+    "horas_reglas": 7.66
+   },
+   "herrajes": {
+    "horas_reales": 1.69,
+    "horas_reglas": 1.6
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 68,
+   "calculo_id": 34,
+   "nro_item": 3,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 68",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 1.46,
+   "alto_m": 2.01,
+   "cant_herrajes": 3,
+   "caracteristicas": {
+    "tipo_hoja": "ciega",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": true,
+    "chapa_doble": false
+   },
+   "peso_kg": 52.1,
+   "uniones": 8,
+   "metros_perfil": 15.6
+  },
+  "horas_reglas": 17.01,
+  "horas_reales": 18.3,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 69,
+   "calculo_id": 35,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 69",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.83,
+   "anclajes": 2,
+   "ancho_m": 1.44,
+   "alto_m": 2.28,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "reja",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 258.1,
+   "uniones": 37,
+   "metros_perfil": 68.1,
+   "metros_soldadura": 6.8,
+   "n_cortes": 39
+  },
+  "horas_reglas": 45.63,
+  "horas_reales": 54.34,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.43,
+    "horas_reglas": 5.21
+   },
+   "armado_soldadura": {
+    "horas_reales": 20.55,
+    "horas_reglas": 17.38
+   },
+   "pulido": {
+    "horas_reales": 7.85,
+    "horas_reglas": 5.21
+   },
+   "pintura": {
+    "horas_reales": 5.1,
+    "horas_reglas": 5.21
+   },
+   "colocacion": {
+    "horas_reales": 13.35,
+    "horas_reglas": 10.43
+   },
+   "herrajes": {
+    "horas_reales": 2.06,
+    "horas_reglas": 2.17
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 70,
+   "calculo_id": 36,
+   "nro_item": 1,
+   "tipo_trabajo": "puerta",
+   "nombre": "Puerta ficticio 70",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 1.36,
+   "alto_m": 2.23,
+   "cant_herrajes": 2,
+   "caracteristicas": {
+    "tipo_hoja": "celosia",
+    "cantidad_hojas": 2,
+    "movimiento": "batiente",
+    "pano_fijo": false
+   },
+   "peso_kg": 74.5,
+   "uniones": 12,
+   "metros_perfil": 34.5
+  },
+  "horas_reglas": 16.85,
+  "horas_reales": 17.3,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 71,
+   "calculo_id": 36,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 71",
+   "cantidad": 6,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 1.89,
+   "alto_m": 1.3,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 11.1,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 177.8,
+   "uniones": 34,
+   "metros_soldadura": 9.9
+  },
+  "horas_reglas": 25.9,
+  "horas_reales": 27.05,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.98,
+    "horas_reglas": 3.53
+   },
+   "armado_soldadura": {
+    "horas_reales": 12.96,
+    "horas_reglas": 11.77
+   },
+   "pulido": {
+    "horas_reales": 3.25,
+    "horas_reglas": 3.53
+   },
+   "colocacion": {
+    "horas_reales": 6.86,
+    "horas_reglas": 7.06
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 72,
+   "calculo_id": 36,
+   "nro_item": 3,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 72",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 3.72,
+   "alto_m": 2.17,
+   "caracteristicas": {
+    "diseno": "horizontales",
+    "separacion_cm": 10.7,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 102.6,
+   "uniones": 21
+  },
+  "horas_reglas": 16.34,
+  "horas_reales": 12.76,
+  "registro_completo": false,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 73,
+   "calculo_id": 37,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 73",
+   "cantidad": 2,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 1.96,
+   "alto_m": 2.14,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 11.3,
+    "fijacion": "soldada"
+   },
+   "peso_kg": 107.6,
+   "uniones": 17,
+   "metros_perfil": 36.1
+  },
+  "horas_reglas": 13.72,
+  "horas_reales": 13.0,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 74,
+   "calculo_id": 37,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 74",
+   "cantidad": 3,
+   "complejidad": 3,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "ancho_m": 2.5,
+   "alto_m": 1.76,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 12.6,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 153.3,
+   "uniones": 21,
+   "metros_perfil": 51.8,
+   "metros_soldadura": 4.7,
+   "n_cortes": 22
+  },
+  "horas_reglas": 30.89,
+  "horas_reales": 34.46,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 75,
+   "calculo_id": 37,
+   "nro_item": 3,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 75",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 2.2,
+   "alto_m": 1.9,
+   "caracteristicas": {
+    "diseno": "con_diseno",
+    "separacion_cm": 11.7,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 104.0,
+   "uniones": 16,
+   "metros_perfil": 33.4,
+   "n_cortes": 15
+  },
+  "horas_reglas": 16.1,
+  "horas_reales": 19.98,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.45,
+    "horas_reglas": 2.54
+   },
+   "armado_soldadura": {
+    "horas_reales": 11.24,
+    "horas_reglas": 8.47
+   },
+   "pulido": {
+    "horas_reales": 2.75,
+    "horas_reglas": 2.54
+   },
+   "pintura": {
+    "horas_reales": 2.54,
+    "horas_reglas": 2.54
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 76,
+   "calculo_id": 38,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 76",
+   "cantidad": 6,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 1.96,
+   "alto_m": 1.36,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 10.5,
+    "fijacion": "soldada"
+   },
+   "peso_kg": 188.9,
+   "uniones": 29,
+   "metros_perfil": 48.9,
+   "metros_soldadura": 6.6
+  },
+  "horas_reglas": 23.56,
+  "horas_reales": 25.37,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.95,
+    "horas_reglas": 2.83
+   },
+   "armado_soldadura": {
+    "horas_reales": 11.52,
+    "horas_reglas": 9.42
+   },
+   "pulido": {
+    "horas_reales": 2.74,
+    "horas_reglas": 2.83
+   },
+   "pintura": {
+    "horas_reales": 2.73,
+    "horas_reglas": 2.83
+   },
+   "colocacion": {
+    "horas_reales": 5.43,
+    "horas_reglas": 5.65
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 77,
+   "calculo_id": 38,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 77",
+   "cantidad": 6,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 2.86,
+   "anclajes": 4,
+   "ancho_m": 2.1,
+   "alto_m": 1.24,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 12.7,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 202.4,
+   "uniones": 39,
+   "metros_soldadura": 7.9,
+   "n_cortes": 33
+  },
+  "horas_reglas": 35.33,
+  "horas_reales": 36.94,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.3,
+    "horas_reglas": 4.24
+   },
+   "armado_soldadura": {
+    "horas_reales": 15.97,
+    "horas_reglas": 14.13
+   },
+   "pulido": {
+    "horas_reales": 3.89,
+    "horas_reglas": 4.24
+   },
+   "pintura": {
+    "horas_reales": 4.16,
+    "horas_reglas": 4.24
+   },
+   "colocacion": {
+    "horas_reales": 8.62,
+    "horas_reglas": 8.48
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 78,
+   "calculo_id": 39,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 78",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 3.08,
+   "alto_m": 1.77,
+   "caracteristicas": {
+    "diseno": "con_diseno",
+    "separacion_cm": 12.2,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 66.8,
+   "uniones": 10,
+   "metros_perfil": 20.6,
+   "metros_soldadura": 2.9
+  },
+  "horas_reglas": 11.36,
+  "horas_reales": 12.64,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 79,
+   "calculo_id": 40,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 79",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 2.65,
+   "alto_m": 1.14,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 13.1,
+    "fijacion": "soldada"
+   },
+   "peso_kg": 86.0,
+   "uniones": 13,
+   "metros_perfil": 24.4,
+   "metros_soldadura": 2.4,
+   "n_cortes": 14
+  },
+  "horas_reglas": 12.13,
+  "horas_reales": 12.34,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 80,
+   "calculo_id": 41,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 80",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 1.5,
+   "alto_m": 1.17,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 10.8,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 49.8,
+   "uniones": 8,
+   "metros_perfil": 21.3,
+   "metros_soldadura": 1.6,
+   "n_cortes": 9
+  },
+  "horas_reglas": 7.8,
+  "horas_reales": 7.65,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 81,
+   "calculo_id": 42,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 81",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.71,
+   "anclajes": 8,
+   "ancho_m": 2.36,
+   "alto_m": 1.76,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 10.4,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 125.4,
+   "uniones": 18,
+   "metros_perfil": 43.1,
+   "metros_soldadura": 4.3
+  },
+  "horas_reglas": 16.01,
+  "horas_reales": 17.79,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 82,
+   "calculo_id": 43,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 82",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 3.68,
+   "alto_m": 1.91,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 12.5,
+    "fijacion": "soldada"
+   },
+   "peso_kg": 83.6,
+   "uniones": 12
+  },
+  "horas_reglas": 14.35,
+  "horas_reales": 14.06,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.68,
+    "horas_reglas": 1.72
+   },
+   "armado_soldadura": {
+    "horas_reales": 5.55,
+    "horas_reglas": 5.74
+   },
+   "pulido": {
+    "horas_reales": 1.81,
+    "horas_reglas": 1.72
+   },
+   "pintura": {
+    "horas_reales": 1.68,
+    "horas_reglas": 1.72
+   },
+   "colocacion": {
+    "horas_reales": 3.34,
+    "horas_reglas": 3.45
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 83,
+   "calculo_id": 43,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 83",
+   "cantidad": 2,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 1.23,
+   "alto_m": 1.71,
+   "caracteristicas": {
+    "diseno": "horizontales",
+    "separacion_cm": 11.8,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 66.4,
+   "uniones": 9
+  },
+  "horas_reglas": 7.64,
+  "horas_reales": 7.23,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 84,
+   "calculo_id": 44,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 84",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "ancho_m": 3.76,
+   "alto_m": 1.74,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 10.9,
+    "fijacion": "soldada"
+   },
+   "peso_kg": 100.8,
+   "uniones": 17,
+   "metros_perfil": 36.4
+  },
+  "horas_reglas": 13.43,
+  "horas_reales": 13.09,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.56,
+    "horas_reglas": 1.61
+   },
+   "armado_soldadura": {
+    "horas_reales": 5.52,
+    "horas_reglas": 5.37
+   },
+   "pulido": {
+    "horas_reales": 1.46,
+    "horas_reglas": 1.61
+   },
+   "pintura": {
+    "horas_reales": 1.49,
+    "horas_reglas": 1.61
+   },
+   "colocacion": {
+    "horas_reales": 3.06,
+    "horas_reglas": 3.22
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 85,
+   "calculo_id": 44,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 85",
+   "cantidad": 4,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.25,
+   "anclajes": 10,
+   "ancho_m": 3.67,
+   "alto_m": 1.01,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 11.3,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 201.0,
+   "uniones": 35,
+   "metros_perfil": 85.7
+  },
+  "horas_reglas": 26.06,
+  "horas_reales": 29.52,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 86,
+   "calculo_id": 45,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 86",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 2.78,
+   "anclajes": 4,
+   "ancho_m": 2.61,
+   "alto_m": 1.47,
+   "caracteristicas": {
+    "diseno": "horizontales",
+    "separacion_cm": 13.3,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 49.6,
+   "uniones": 9,
+   "metros_soldadura": 1.7,
+   "n_cortes": 7
+  },
+  "horas_reglas": 10.78,
+  "horas_reales": 8.72,
+  "registro_completo": false,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.45,
+    "horas_reglas": 1.29
+   },
+   "armado_soldadura": {
+    "horas_reales": 4.57,
+    "horas_reglas": 4.31
+   },
+   "pulido": {
+    "horas_reales": 1.36,
+    "horas_reglas": 1.29
+   },
+   "pintura": {
+    "horas_reales": 1.34,
+    "horas_reglas": 1.29
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 87,
+   "calculo_id": 45,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 87",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 5.65,
+   "anclajes": 8,
+   "ancho_m": 1.82,
+   "alto_m": 1.08,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 12.3,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 82.9,
+   "uniones": 19,
+   "metros_soldadura": 3.3,
+   "n_cortes": 21
+  },
+  "horas_reglas": 12.02,
+  "horas_reales": 12.31,
+  "registro_completo": false,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "armado_soldadura": {
+    "horas_reales": 6.2,
+    "horas_reglas": 4.81
+   },
+   "pulido": {
+    "horas_reales": 1.55,
+    "horas_reglas": 1.44
+   },
+   "pintura": {
+    "horas_reales": 0.66,
+    "horas_reglas": 1.44
+   },
+   "colocacion": {
+    "horas_reales": 3.9,
+    "horas_reglas": 2.88
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 88,
+   "calculo_id": 46,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 88",
+   "cantidad": 6,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 3.75,
+   "alto_m": 1.38,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 12.3,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 504.6,
+   "uniones": 111,
+   "metros_perfil": 139.8
+  },
+  "horas_reglas": 49.5,
+  "horas_reales": 58.73,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 7.3,
+    "horas_reglas": 5.94
+   },
+   "armado_soldadura": {
+    "horas_reales": 25.64,
+    "horas_reglas": 19.8
+   },
+   "pulido": {
+    "horas_reales": 7.66,
+    "horas_reglas": 5.94
+   },
+   "pintura": {
+    "horas_reales": 5.92,
+    "horas_reglas": 5.94
+   },
+   "colocacion": {
+    "horas_reales": 12.21,
+    "horas_reglas": 11.88
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 89,
+   "calculo_id": 46,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 89",
+   "cantidad": 6,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 1.74,
+   "alto_m": 1.01,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 10.9,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 169.9,
+   "uniones": 24,
+   "metros_perfil": 84.8,
+   "metros_soldadura": 6.7,
+   "n_cortes": 20
+  },
+  "horas_reglas": 19.83,
+  "horas_reales": 27.59,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 90,
+   "calculo_id": 46,
+   "nro_item": 3,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 90",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 2.97,
+   "anclajes": 3,
+   "ancho_m": 2.78,
+   "alto_m": 1.07,
+   "caracteristicas": {
+    "diseno": "horizontales",
+    "separacion_cm": 10.5,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 97.5,
+   "uniones": 18,
+   "metros_perfil": 26.6
+  },
+  "horas_reglas": 15.57,
+  "horas_reales": 19.48,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.34,
+    "horas_reglas": 1.87
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.27,
+    "horas_reglas": 6.23
+   },
+   "pulido": {
+    "horas_reales": 2.53,
+    "horas_reglas": 1.87
+   },
+   "pintura": {
+    "horas_reales": 2.13,
+    "horas_reglas": 1.87
+   },
+   "colocacion": {
+    "horas_reales": 4.21,
+    "horas_reglas": 3.74
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 91,
+   "calculo_id": 47,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 91",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 1.12,
+   "alto_m": 2.0,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 10.4,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 60.1,
+   "uniones": 14,
+   "metros_perfil": 23.1,
+   "metros_soldadura": 2.5,
+   "n_cortes": 15
+  },
+  "horas_reglas": 12.3,
+  "horas_reales": 13.3,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.73,
+    "horas_reglas": 1.48
+   },
+   "armado_soldadura": {
+    "horas_reales": 5.9,
+    "horas_reglas": 4.92
+   },
+   "pulido": {
+    "horas_reales": 1.75,
+    "horas_reglas": 1.48
+   },
+   "pintura": {
+    "horas_reales": 0.68,
+    "horas_reglas": 1.48
+   },
+   "colocacion": {
+    "horas_reales": 3.24,
+    "horas_reglas": 2.95
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 92,
+   "calculo_id": 47,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 92",
+   "cantidad": 2,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 1.59,
+   "alto_m": 1.78,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 10.4,
+    "fijacion": "soldada"
+   },
+   "peso_kg": 67.3,
+   "uniones": 9,
+   "metros_perfil": 32.0,
+   "metros_soldadura": 1.9
+  },
+  "horas_reglas": 9.76,
+  "horas_reales": 10.47,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 93,
+   "calculo_id": 47,
+   "nro_item": 3,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 93",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.84,
+   "anclajes": 12,
+   "ancho_m": 3.65,
+   "alto_m": 1.63,
+   "caracteristicas": {
+    "diseno": "horizontales",
+    "separacion_cm": 13.2,
+    "fijacion": "soldada"
+   },
+   "peso_kg": 278.1,
+   "uniones": 54,
+   "metros_perfil": 90.0,
+   "metros_soldadura": 15.5
+  },
+  "horas_reglas": 31.24,
+  "horas_reales": 35.63,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 94,
+   "calculo_id": 48,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 94",
+   "cantidad": 6,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 2.06,
+   "alto_m": 2.01,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 10.7,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 375.3,
+   "uniones": 55,
+   "metros_perfil": 182.5,
+   "metros_soldadura": 16.1
+  },
+  "horas_reglas": 34.44,
+  "horas_reales": 40.26,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.29,
+    "horas_reglas": 4.13
+   },
+   "armado_soldadura": {
+    "horas_reales": 18.71,
+    "horas_reglas": 13.78
+   },
+   "pulido": {
+    "horas_reales": 4.09,
+    "horas_reglas": 4.13
+   },
+   "pintura": {
+    "horas_reales": 3.88,
+    "horas_reglas": 4.13
+   },
+   "colocacion": {
+    "horas_reales": 8.29,
+    "horas_reglas": 8.27
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 95,
+   "calculo_id": 49,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 95",
+   "cantidad": 4,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 5.01,
+   "anclajes": 7,
+   "ancho_m": 1.18,
+   "alto_m": 1.18,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 10.6,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 89.2,
+   "uniones": 12,
+   "metros_perfil": 32.5
+  },
+  "horas_reglas": 15.36,
+  "horas_reales": 21.18,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 96,
+   "calculo_id": 49,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 96",
+   "cantidad": 4,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.12,
+   "anclajes": 11,
+   "ancho_m": 2.17,
+   "alto_m": 2.19,
+   "caracteristicas": {
+    "diseno": "con_diseno",
+    "separacion_cm": 10.1,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 236.4,
+   "uniones": 41
+  },
+  "horas_reglas": 27.62,
+  "horas_reales": 34.54,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.41,
+    "horas_reglas": 3.31
+   },
+   "armado_soldadura": {
+    "horas_reales": 15.57,
+    "horas_reglas": 11.05
+   },
+   "pulido": {
+    "horas_reales": 3.25,
+    "horas_reglas": 3.31
+   },
+   "pintura": {
+    "horas_reales": 3.23,
+    "horas_reglas": 3.31
+   },
+   "colocacion": {
+    "horas_reales": 8.08,
+    "horas_reglas": 6.63
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 97,
+   "calculo_id": 50,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 97",
+   "cantidad": 3,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "ancho_m": 3.65,
+   "alto_m": 1.59,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 12.2,
+    "fijacion": "amurada"
+   },
+   "peso_kg": 271.9,
+   "uniones": 47,
+   "metros_soldadura": 10.2
+  },
+  "horas_reglas": 30.53,
+  "horas_reales": 29.7,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.87,
+    "horas_reglas": 3.66
+   },
+   "armado_soldadura": {
+    "horas_reales": 13.37,
+    "horas_reglas": 12.21
+   },
+   "pulido": {
+    "horas_reales": 3.37,
+    "horas_reglas": 3.66
+   },
+   "pintura": {
+    "horas_reales": 1.65,
+    "horas_reglas": 3.66
+   },
+   "colocacion": {
+    "horas_reales": 7.44,
+    "horas_reglas": 7.33
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 98,
+   "calculo_id": 50,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 98",
+   "cantidad": 4,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 1.99,
+   "alto_m": 2.17,
+   "caracteristicas": {
+    "diseno": "verticales",
+    "separacion_cm": 12.2,
+    "fijacion": "soldada"
+   },
+   "peso_kg": 219.1,
+   "uniones": 45,
+   "metros_soldadura": 10.6
+  },
+  "horas_reglas": 25.35,
+  "horas_reales": 24.32,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.11,
+    "horas_reglas": 3.04
+   },
+   "armado_soldadura": {
+    "horas_reales": 9.61,
+    "horas_reglas": 10.14
+   },
+   "pulido": {
+    "horas_reales": 3.12,
+    "horas_reglas": 3.04
+   },
+   "pintura": {
+    "horas_reales": 2.89,
+    "horas_reglas": 3.04
+   },
+   "colocacion": {
+    "horas_reales": 5.59,
+    "horas_reglas": 6.08
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 99,
+   "calculo_id": 51,
+   "nro_item": 1,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 99",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "ancho_m": 2.63,
+   "alto_m": 1.22,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 11.5,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 87.7,
+   "uniones": 18,
+   "metros_perfil": 23.9,
+   "metros_soldadura": 3.1,
+   "n_cortes": 15
+  },
+  "horas_reglas": 12.77,
+  "horas_reales": 14.99,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 100,
+   "calculo_id": 51,
+   "nro_item": 2,
+   "tipo_trabajo": "reja",
+   "nombre": "Reja ficticio 100",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 2.51,
+   "alto_m": 2.08,
+   "caracteristicas": {
+    "diseno": "cuadricula",
+    "separacion_cm": 12.7,
+    "fijacion": "atornillada"
+   },
+   "peso_kg": 86.2,
+   "uniones": 16
+  },
+  "horas_reglas": 10.92,
+  "horas_reales": 11.69,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 101,
+   "calculo_id": 52,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 101",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "alto_m": 9.64,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 4,
+    "separacion_parantes_m": 0.99,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 88.9,
+   "uniones": 20,
+   "metros_perfil": 34.6,
+   "metros_soldadura": 4.0
+  },
+  "horas_reglas": 20.52,
+  "horas_reales": 20.44,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.37,
+    "horas_reglas": 2.46
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.08,
+    "horas_reglas": 8.21
+   },
+   "pulido": {
+    "horas_reales": 2.43,
+    "horas_reglas": 2.46
+   },
+   "pintura": {
+    "horas_reales": 2.45,
+    "horas_reglas": 2.46
+   },
+   "colocacion": {
+    "horas_reales": 5.11,
+    "horas_reglas": 4.92
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 102,
+   "calculo_id": 52,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 102",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": false,
+   "alto_m": 12.63,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 11,
+    "separacion_parantes_m": 1.41,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": true
+   },
+   "peso_kg": 135.2,
+   "uniones": 25,
+   "metros_soldadura": 5.3
+  },
+  "horas_reglas": 26.62,
+  "horas_reales": 27.63,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.42,
+    "horas_reglas": 4.2
+   },
+   "armado_soldadura": {
+    "horas_reales": 14.66,
+    "horas_reglas": 14.01
+   },
+   "pulido": {
+    "horas_reales": 4.94,
+    "horas_reglas": 4.2
+   },
+   "pintura": {
+    "horas_reales": 3.61,
+    "horas_reglas": 4.2
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 103,
+   "calculo_id": 53,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 103",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "alto_m": 4.51,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 4,
+    "separacion_parantes_m": 0.92,
+    "fijacion": "lateral",
+    "tramos_curvos": false,
+    "cano_redondo": true
+   },
+   "peso_kg": 45.8,
+   "uniones": 8
+  },
+  "horas_reglas": 10.05,
+  "horas_reales": 10.05,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 104,
+   "calculo_id": 53,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 104",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": false,
+   "alto_m": 10.81,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 8,
+    "separacion_parantes_m": 1.42,
+    "fijacion": "zanca",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 103.0,
+   "uniones": 17,
+   "n_cortes": 20
+  },
+  "horas_reglas": 26.94,
+  "horas_reales": 27.04,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 105,
+   "calculo_id": 54,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 105",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "alto_m": 3.41,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 10,
+    "separacion_parantes_m": 1.42,
+    "fijacion": "lateral",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 26.9,
+   "uniones": 4,
+   "metros_soldadura": 1.1
+  },
+  "horas_reglas": 9.18,
+  "horas_reales": 10.2,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 106,
+   "calculo_id": 54,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 106",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "alto_m": 13.78,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 4,
+    "separacion_parantes_m": 1.4,
+    "fijacion": "zanca",
+    "tramos_curvos": false,
+    "cano_redondo": true
+   },
+   "peso_kg": 136.0,
+   "uniones": 22,
+   "metros_perfil": 43.6,
+   "metros_soldadura": 6.4
+  },
+  "horas_reglas": 34.07,
+  "horas_reales": 40.04,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.19,
+    "horas_reglas": 4.09
+   },
+   "armado_soldadura": {
+    "horas_reales": 19.38,
+    "horas_reglas": 13.63
+   },
+   "pulido": {
+    "horas_reales": 4.45,
+    "horas_reglas": 4.09
+   },
+   "pintura": {
+    "horas_reales": 4.37,
+    "horas_reglas": 4.09
+   },
+   "colocacion": {
+    "horas_reales": 7.65,
+    "horas_reglas": 8.18
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 107,
+   "calculo_id": 54,
+   "nro_item": 3,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 107",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "alto_m": 7.37,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 4,
+    "separacion_parantes_m": 1.11,
+    "fijacion": "zanca",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 61.5,
+   "uniones": 10,
+   "metros_perfil": 17.3
+  },
+  "horas_reglas": 18.69,
+  "horas_reales": 22.0,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.39,
+    "horas_reglas": 2.24
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.87,
+    "horas_reglas": 7.48
+   },
+   "pulido": {
+    "horas_reales": 3.42,
+    "horas_reglas": 2.24
+   },
+   "pintura": {
+    "horas_reales": 2.37,
+    "horas_reglas": 2.24
+   },
+   "colocacion": {
+    "horas_reales": 4.95,
+    "horas_reglas": 4.49
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 108,
+   "calculo_id": 55,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 108",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.2,
+   "anclajes": 2,
+   "alto_m": 13.6,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 3,
+    "separacion_parantes_m": 1.31,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 113.2,
+   "uniones": 26,
+   "metros_perfil": 37.6
+  },
+  "horas_reglas": 33.64,
+  "horas_reales": 39.16,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.7,
+    "horas_reglas": 4.04
+   },
+   "armado_soldadura": {
+    "horas_reales": 14.64,
+    "horas_reglas": 13.46
+   },
+   "pulido": {
+    "horas_reales": 4.01,
+    "horas_reglas": 4.04
+   },
+   "pintura": {
+    "horas_reales": 4.21,
+    "horas_reglas": 4.04
+   },
+   "colocacion": {
+    "horas_reales": 12.6,
+    "horas_reglas": 8.07
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 109,
+   "calculo_id": 55,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 109",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "alto_m": 11.24,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 5,
+    "separacion_parantes_m": 1.36,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": true
+   },
+   "peso_kg": 107.4,
+   "uniones": 26,
+   "metros_perfil": 31.8,
+   "metros_soldadura": 5.4
+  },
+  "horas_reglas": 23.78,
+  "horas_reales": 24.54,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 110,
+   "calculo_id": 56,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 110",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 2.87,
+   "anclajes": 5,
+   "alto_m": 12.11,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 5,
+    "separacion_parantes_m": 1.32,
+    "fijacion": "lateral",
+    "tramos_curvos": true,
+    "cano_redondo": false
+   },
+   "peso_kg": 117.2,
+   "uniones": 21
+  },
+  "horas_reglas": 25.55,
+  "horas_reales": 37.42,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.37,
+    "horas_reglas": 3.07
+   },
+   "armado_soldadura": {
+    "horas_reales": 18.75,
+    "horas_reglas": 10.22
+   },
+   "pulido": {
+    "horas_reales": 5.48,
+    "horas_reglas": 3.07
+   },
+   "pintura": {
+    "horas_reales": 3.37,
+    "horas_reglas": 3.07
+   },
+   "colocacion": {
+    "horas_reales": 6.45,
+    "horas_reglas": 6.13
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 111,
+   "calculo_id": 56,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 111",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": false,
+   "alto_m": 10.8,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 8,
+    "separacion_parantes_m": 0.91,
+    "fijacion": "lateral",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 114.9,
+   "uniones": 23,
+   "metros_perfil": 33.1
+  },
+  "horas_reglas": 26.92,
+  "horas_reales": 24.35,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.48,
+    "horas_reglas": 4.25
+   },
+   "armado_soldadura": {
+    "horas_reales": 13.89,
+    "horas_reglas": 14.17
+   },
+   "pulido": {
+    "horas_reales": 4.26,
+    "horas_reglas": 4.25
+   },
+   "pintura": {
+    "horas_reales": 1.72,
+    "horas_reglas": 4.25
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 112,
+   "calculo_id": 56,
+   "nro_item": 3,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 112",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": false,
+   "alto_m": 9.4,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 10,
+    "separacion_parantes_m": 1.27,
+    "fijacion": "zanca",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 84.0,
+   "uniones": 15,
+   "metros_perfil": 22.3,
+   "metros_soldadura": 2.4,
+   "n_cortes": 12
+  },
+  "horas_reglas": 23.56,
+  "horas_reales": 30.29,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.3,
+    "horas_reglas": 3.72
+   },
+   "armado_soldadura": {
+    "horas_reales": 17.47,
+    "horas_reglas": 12.4
+   },
+   "pulido": {
+    "horas_reales": 5.98,
+    "horas_reglas": 3.72
+   },
+   "pintura": {
+    "horas_reales": 3.54,
+    "horas_reglas": 3.72
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 113,
+   "calculo_id": 57,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 113",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "alto_m": 12.91,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 3,
+    "separacion_parantes_m": 0.91,
+    "fijacion": "zanca",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 133.4,
+   "uniones": 31,
+   "n_cortes": 27
+  },
+  "horas_reglas": 31.98,
+  "horas_reales": 33.41,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.68,
+    "horas_reglas": 3.84
+   },
+   "armado_soldadura": {
+    "horas_reales": 15.21,
+    "horas_reglas": 12.79
+   },
+   "pulido": {
+    "horas_reales": 3.89,
+    "horas_reglas": 3.84
+   },
+   "pintura": {
+    "horas_reales": 3.96,
+    "horas_reglas": 3.84
+   },
+   "colocacion": {
+    "horas_reales": 6.67,
+    "horas_reglas": 7.68
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 114,
+   "calculo_id": 57,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 114",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.61,
+   "anclajes": 6,
+   "alto_m": 13.57,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 6,
+    "separacion_parantes_m": 1.47,
+    "fijacion": "lateral",
+    "tramos_curvos": true,
+    "cano_redondo": true
+   },
+   "peso_kg": 113.9,
+   "uniones": 18,
+   "metros_perfil": 35.6,
+   "metros_soldadura": 3.7,
+   "n_cortes": 15
+  },
+  "horas_reglas": 33.57,
+  "horas_reales": 46.09,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.21,
+    "horas_reglas": 4.03
+   },
+   "armado_soldadura": {
+    "horas_reales": 22.1,
+    "horas_reglas": 13.43
+   },
+   "pulido": {
+    "horas_reales": 6.23,
+    "horas_reglas": 4.03
+   },
+   "pintura": {
+    "horas_reales": 3.69,
+    "horas_reglas": 4.03
+   },
+   "colocacion": {
+    "horas_reales": 9.86,
+    "horas_reglas": 8.06
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 115,
+   "calculo_id": 58,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 115",
+   "cantidad": 2,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "alto_m": 4.8,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 5,
+    "separacion_parantes_m": 0.96,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 73.4,
+   "uniones": 10,
+   "metros_perfil": 25.2,
+   "metros_soldadura": 2.3,
+   "n_cortes": 8
+  },
+  "horas_reglas": 19.16,
+  "horas_reales": 18.89,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 116,
+   "calculo_id": 59,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 116",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "alto_m": 9.92,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 6,
+    "separacion_parantes_m": 1.48,
+    "fijacion": "zanca",
+    "tramos_curvos": false,
+    "cano_redondo": true
+   },
+   "peso_kg": 92.9,
+   "uniones": 13,
+   "metros_perfil": 30.7,
+   "n_cortes": 14
+  },
+  "horas_reglas": 24.81,
+  "horas_reales": 24.46,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 117,
+   "calculo_id": 60,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 117",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "alto_m": 11.23,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 5,
+    "separacion_parantes_m": 1.43,
+    "fijacion": "superior",
+    "tramos_curvos": true,
+    "cano_redondo": true
+   },
+   "peso_kg": 86.7,
+   "uniones": 14,
+   "metros_perfil": 36.1,
+   "n_cortes": 12
+  },
+  "horas_reglas": 27.95,
+  "horas_reales": 34.76,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 118,
+   "calculo_id": 60,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 118",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "alto_m": 11.01,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 11,
+    "separacion_parantes_m": 1.47,
+    "fijacion": "zanca",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 108.7,
+   "uniones": 23,
+   "metros_perfil": 29.1,
+   "n_cortes": 24
+  },
+  "horas_reglas": 35.65,
+  "horas_reales": 41.69,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.32,
+    "horas_reglas": 4.28
+   },
+   "armado_soldadura": {
+    "horas_reales": 18.62,
+    "horas_reglas": 14.26
+   },
+   "pulido": {
+    "horas_reales": 5.21,
+    "horas_reglas": 4.28
+   },
+   "pintura": {
+    "horas_reales": 4.39,
+    "horas_reglas": 4.28
+   },
+   "colocacion": {
+    "horas_reales": 9.15,
+    "horas_reglas": 8.56
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 119,
+   "calculo_id": 61,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 119",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.54,
+   "anclajes": 7,
+   "alto_m": 8.06,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 5,
+    "separacion_parantes_m": 1.26,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 72.3,
+   "uniones": 12,
+   "metros_perfil": 26.6
+  },
+  "horas_reglas": 20.34,
+  "horas_reales": 21.23,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.33,
+    "horas_reglas": 2.44
+   },
+   "armado_soldadura": {
+    "horas_reales": 7.55,
+    "horas_reglas": 8.14
+   },
+   "pulido": {
+    "horas_reales": 2.44,
+    "horas_reglas": 2.44
+   },
+   "pintura": {
+    "horas_reales": 2.37,
+    "horas_reglas": 2.44
+   },
+   "colocacion": {
+    "horas_reales": 6.54,
+    "horas_reglas": 4.88
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 120,
+   "calculo_id": 61,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 120",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": false,
+   "alto_m": 14.75,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 11,
+    "separacion_parantes_m": 1.04,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": true
+   },
+   "peso_kg": 142.4,
+   "uniones": 28,
+   "metros_perfil": 37.2,
+   "metros_soldadura": 5.8,
+   "n_cortes": 25
+  },
+  "horas_reglas": 47.32,
+  "horas_reales": 59.2,
+  "registro_completo": false,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 8.29,
+    "horas_reglas": 7.47
+   },
+   "armado_soldadura": {
+    "horas_reales": 37.16,
+    "horas_reglas": 24.91
+   },
+   "pulido": {
+    "horas_reales": 13.75,
+    "horas_reglas": 7.47
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 121,
+   "calculo_id": 62,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 121",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.7,
+   "anclajes": 12,
+   "alto_m": 7.51,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 11,
+    "separacion_parantes_m": 1.29,
+    "fijacion": "zanca",
+    "tramos_curvos": false,
+    "cano_redondo": true
+   },
+   "peso_kg": 73.5,
+   "uniones": 17,
+   "n_cortes": 19
+  },
+  "horas_reglas": 16.17,
+  "horas_reales": 20.78,
+  "registro_completo": false,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "armado_soldadura": {
+    "horas_reales": 10.44,
+    "horas_reglas": 6.47
+   },
+   "pulido": {
+    "horas_reales": 3.23,
+    "horas_reglas": 1.94
+   },
+   "pintura": {
+    "horas_reales": 2.01,
+    "horas_reglas": 1.94
+   },
+   "colocacion": {
+    "horas_reales": 5.1,
+    "horas_reglas": 3.88
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 122,
+   "calculo_id": 62,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 122",
+   "cantidad": 2,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "alto_m": 6.96,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 4,
+    "separacion_parantes_m": 1.22,
+    "fijacion": "lateral",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 115.0,
+   "uniones": 19,
+   "metros_perfil": 44.3,
+   "metros_soldadura": 5.6,
+   "n_cortes": 20
+  },
+  "horas_reglas": 27.09,
+  "horas_reales": 28.87,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.32,
+    "horas_reglas": 3.25
+   },
+   "armado_soldadura": {
+    "horas_reales": 12.38,
+    "horas_reglas": 10.83
+   },
+   "pulido": {
+    "horas_reales": 3.28,
+    "horas_reglas": 3.25
+   },
+   "pintura": {
+    "horas_reales": 3.29,
+    "horas_reglas": 3.25
+   },
+   "colocacion": {
+    "horas_reales": 6.6,
+    "horas_reglas": 6.5
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 123,
+   "calculo_id": 63,
+   "nro_item": 1,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 123",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "alto_m": 4.09,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "verticales",
+    "lineas_o_barrotes": 9,
+    "separacion_parantes_m": 0.97,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": true
+   },
+   "peso_kg": 72.5,
+   "uniones": 12,
+   "metros_soldadura": 2.0
+  },
+  "horas_reglas": 25.31,
+  "horas_reales": 31.3,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.5,
+    "horas_reglas": 3.04
+   },
+   "armado_soldadura": {
+    "horas_reales": 15.02,
+    "horas_reglas": 10.12
+   },
+   "pulido": {
+    "horas_reales": 4.53,
+    "horas_reglas": 3.04
+   },
+   "pintura": {
+    "horas_reales": 1.38,
+    "horas_reglas": 3.04
+   },
+   "colocacion": {
+    "horas_reales": 6.87,
+    "horas_reglas": 6.07
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 124,
+   "calculo_id": 63,
+   "nro_item": 2,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 124",
+   "cantidad": 2,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "alto_m": 7.67,
+   "caracteristicas": {
+    "inclinacion": "horizontal",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 5,
+    "separacion_parantes_m": 1.43,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 116.5,
+   "uniones": 19,
+   "metros_soldadura": 5.2,
+   "n_cortes": 16
+  },
+  "horas_reglas": 45.41,
+  "horas_reales": 42.41,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.66,
+    "horas_reglas": 5.45
+   },
+   "armado_soldadura": {
+    "horas_reales": 18.02,
+    "horas_reglas": 18.17
+   },
+   "pulido": {
+    "horas_reales": 5.4,
+    "horas_reglas": 5.45
+   },
+   "pintura": {
+    "horas_reales": 2.6,
+    "horas_reglas": 5.45
+   },
+   "colocacion": {
+    "horas_reales": 10.73,
+    "horas_reglas": 10.9
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 125,
+   "calculo_id": 63,
+   "nro_item": 3,
+   "tipo_trabajo": "baranda",
+   "nombre": "Baranda ficticio 125",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "alto_m": 13.59,
+   "caracteristicas": {
+    "inclinacion": "inclinada",
+    "tipo_panel": "horizontales",
+    "lineas_o_barrotes": 4,
+    "separacion_parantes_m": 1.18,
+    "fijacion": "superior",
+    "tramos_curvos": false,
+    "cano_redondo": false
+   },
+   "peso_kg": 219.1,
+   "uniones": 31,
+   "metros_perfil": 55.3,
+   "n_cortes": 26
+  },
+  "horas_reglas": 60.51,
+  "horas_reales": 62.67,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 6.32,
+    "horas_reglas": 7.26
+   },
+   "armado_soldadura": {
+    "horas_reales": 25.1,
+    "horas_reglas": 24.2
+   },
+   "pulido": {
+    "horas_reales": 8.54,
+    "horas_reglas": 7.26
+   },
+   "pintura": {
+    "horas_reales": 7.92,
+    "horas_reglas": 7.26
+   },
+   "colocacion": {
+    "horas_reales": 14.79,
+    "horas_reglas": 14.52
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 126,
+   "calculo_id": 64,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 126",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 2,
+   "ancho_m": 1.29,
+   "caracteristicas": {
+    "escalones": 18,
+    "tramos": 1,
+    "descansos": 1,
+    "tipo_escalones": "otro",
+    "tipo_zanca": "plancha",
+    "pilares": 2,
+    "caracol": false
+   },
+   "peso_kg": 407.2,
+   "uniones": 71,
+   "metros_perfil": 147.9,
+   "metros_soldadura": 16.9
+  },
+  "horas_reglas": 61.3,
+  "horas_reales": 74.72,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 127,
+   "calculo_id": 65,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 127",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.03,
+   "anclajes": 11,
+   "ancho_m": 1.16,
+   "caracteristicas": {
+    "escalones": 11,
+    "tramos": 2,
+    "descansos": 1,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "pnc",
+    "pilares": 0,
+    "caracol": false
+   },
+   "peso_kg": 215.1,
+   "uniones": 37,
+   "metros_perfil": 65.3
+  },
+  "horas_reglas": 23.3,
+  "horas_reales": 26.66,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 128,
+   "calculo_id": 65,
+   "nro_item": 2,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 128",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "ancho_m": 0.91,
+   "caracteristicas": {
+    "escalones": 21,
+    "tramos": 2,
+    "descansos": 1,
+    "tipo_escalones": "metal_desplegado",
+    "tipo_zanca": "tubo",
+    "pilares": 1,
+    "caracol": false
+   },
+   "peso_kg": 281.7,
+   "uniones": 46,
+   "metros_perfil": 73.3
+  },
+  "horas_reglas": 50.8,
+  "horas_reales": 58.12,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 129,
+   "calculo_id": 65,
+   "nro_item": 3,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 129",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 1.21,
+   "caracteristicas": {
+    "escalones": 21,
+    "tramos": 2,
+    "descansos": 2,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "pnc",
+    "pilares": 4,
+    "caracol": false
+   },
+   "peso_kg": 482.0,
+   "uniones": 93,
+   "metros_perfil": 151.7,
+   "metros_soldadura": 24.6
+  },
+  "horas_reglas": 73.65,
+  "horas_reales": 82.95,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 9.38,
+    "horas_reglas": 8.84
+   },
+   "armado_soldadura": {
+    "horas_reales": 33.74,
+    "horas_reglas": 29.46
+   },
+   "pulido": {
+    "horas_reales": 9.59,
+    "horas_reglas": 8.84
+   },
+   "pintura": {
+    "horas_reales": 9.86,
+    "horas_reglas": 8.84
+   },
+   "colocacion": {
+    "horas_reales": 20.38,
+    "horas_reglas": 17.68
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 130,
+   "calculo_id": 66,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 130",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 1.0,
+   "caracteristicas": {
+    "escalones": 11,
+    "tramos": 1,
+    "descansos": 0,
+    "tipo_escalones": "metal_desplegado",
+    "tipo_zanca": "pnc",
+    "pilares": 4,
+    "caracol": false
+   },
+   "peso_kg": 195.4,
+   "uniones": 28,
+   "metros_soldadura": 6.5,
+   "n_cortes": 24
+  },
+  "horas_reglas": 27.6,
+  "horas_reales": 27.62,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.78,
+    "horas_reglas": 3.31
+   },
+   "armado_soldadura": {
+    "horas_reales": 11.95,
+    "horas_reglas": 11.04
+   },
+   "pulido": {
+    "horas_reales": 2.96,
+    "horas_reglas": 3.31
+   },
+   "pintura": {
+    "horas_reales": 3.12,
+    "horas_reglas": 3.31
+   },
+   "colocacion": {
+    "horas_reales": 6.81,
+    "horas_reglas": 6.62
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 131,
+   "calculo_id": 66,
+   "nro_item": 2,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 131",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 2,
+   "ancho_m": 0.88,
+   "caracteristicas": {
+    "escalones": 8,
+    "tramos": 1,
+    "descansos": 0,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "plancha",
+    "pilares": 0,
+    "caracol": true
+   },
+   "peso_kg": 113.5,
+   "uniones": 19,
+   "metros_perfil": 32.9,
+   "metros_soldadura": 4.0,
+   "n_cortes": 17
+  },
+  "horas_reglas": 15.26,
+  "horas_reales": 24.49,
+  "registro_completo": false,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 132,
+   "calculo_id": 66,
+   "nro_item": 3,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 132",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 1.3,
+   "caracteristicas": {
+    "escalones": 20,
+    "tramos": 1,
+    "descansos": 1,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "plancha",
+    "pilares": 4,
+    "caracol": true
+   },
+   "peso_kg": 516.1,
+   "uniones": 91,
+   "metros_perfil": 149.5
+  },
+  "horas_reglas": 70.98,
+  "horas_reales": 115.31,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 16.23,
+    "horas_reglas": 8.52
+   },
+   "armado_soldadura": {
+    "horas_reales": 49.42,
+    "horas_reglas": 28.39
+   },
+   "pulido": {
+    "horas_reales": 9.12,
+    "horas_reglas": 8.52
+   },
+   "pintura": {
+    "horas_reales": 9.21,
+    "horas_reglas": 8.52
+   },
+   "colocacion": {
+    "horas_reales": 31.33,
+    "horas_reglas": 17.04
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 133,
+   "calculo_id": 67,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 133",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 1.18,
+   "caracteristicas": {
+    "escalones": 18,
+    "tramos": 1,
+    "descansos": 1,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "plancha",
+    "pilares": 0,
+    "caracol": false
+   },
+   "peso_kg": 298.6,
+   "uniones": 50,
+   "metros_perfil": 74.9,
+   "n_cortes": 59
+  },
+  "horas_reglas": 40.98,
+  "horas_reales": 53.24,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 6.44,
+    "horas_reglas": 4.92
+   },
+   "armado_soldadura": {
+    "horas_reales": 26.02,
+    "horas_reglas": 16.39
+   },
+   "pulido": {
+    "horas_reales": 6.45,
+    "horas_reglas": 4.92
+   },
+   "pintura": {
+    "horas_reales": 1.97,
+    "horas_reglas": 4.92
+   },
+   "colocacion": {
+    "horas_reales": 12.36,
+    "horas_reglas": 9.84
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 134,
+   "calculo_id": 68,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 134",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "ancho_m": 1.05,
+   "caracteristicas": {
+    "escalones": 14,
+    "tramos": 1,
+    "descansos": 1,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "pnc",
+    "pilares": 1,
+    "caracol": false
+   },
+   "peso_kg": 283.5,
+   "uniones": 55,
+   "metros_soldadura": 8.9
+  },
+  "horas_reglas": 41.63,
+  "horas_reales": 41.06,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 6.33,
+    "horas_reglas": 5.0
+   },
+   "armado_soldadura": {
+    "horas_reales": 16.39,
+    "horas_reglas": 16.65
+   },
+   "pulido": {
+    "horas_reales": 5.59,
+    "horas_reglas": 5.0
+   },
+   "pintura": {
+    "horas_reales": 2.03,
+    "horas_reglas": 5.0
+   },
+   "colocacion": {
+    "horas_reales": 10.72,
+    "horas_reglas": 9.99
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 135,
+   "calculo_id": 69,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 135",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.34,
+   "anclajes": 10,
+   "ancho_m": 0.82,
+   "caracteristicas": {
+    "escalones": 19,
+    "tramos": 1,
+    "descansos": 1,
+    "tipo_escalones": "metal_desplegado",
+    "tipo_zanca": "pnc",
+    "pilares": 0,
+    "caracol": false
+   },
+   "peso_kg": 245.3,
+   "uniones": 60,
+   "metros_perfil": 73.3
+  },
+  "horas_reglas": 31.93,
+  "horas_reales": 47.25,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.9,
+    "horas_reglas": 3.83
+   },
+   "armado_soldadura": {
+    "horas_reales": 20.54,
+    "horas_reglas": 12.77
+   },
+   "pulido": {
+    "horas_reales": 6.31,
+    "horas_reglas": 3.83
+   },
+   "pintura": {
+    "horas_reales": 4.07,
+    "horas_reglas": 3.83
+   },
+   "colocacion": {
+    "horas_reales": 11.43,
+    "horas_reglas": 7.66
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 136,
+   "calculo_id": 69,
+   "nro_item": 2,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 136",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 1.16,
+   "caracteristicas": {
+    "escalones": 15,
+    "tramos": 2,
+    "descansos": 2,
+    "tipo_escalones": "metal_desplegado",
+    "tipo_zanca": "pnc",
+    "pilares": 1,
+    "caracol": false
+   },
+   "peso_kg": 257.5,
+   "uniones": 46,
+   "metros_perfil": 64.5,
+   "metros_soldadura": 10.5
+  },
+  "horas_reglas": 39.34,
+  "horas_reales": 45.05,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.13,
+    "horas_reglas": 4.72
+   },
+   "armado_soldadura": {
+    "horas_reales": 18.04,
+    "horas_reglas": 15.74
+   },
+   "pulido": {
+    "horas_reales": 4.31,
+    "horas_reglas": 4.72
+   },
+   "pintura": {
+    "horas_reales": 5.02,
+    "horas_reglas": 4.72
+   },
+   "colocacion": {
+    "horas_reales": 12.55,
+    "horas_reglas": 9.44
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 137,
+   "calculo_id": 70,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 137",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "ancho_m": 1.28,
+   "caracteristicas": {
+    "escalones": 14,
+    "tramos": 2,
+    "descansos": 1,
+    "tipo_escalones": "otro",
+    "tipo_zanca": "pnc",
+    "pilares": 2,
+    "caracol": false
+   },
+   "peso_kg": 338.1,
+   "uniones": 63,
+   "metros_perfil": 156.8,
+   "metros_soldadura": 13.8,
+   "n_cortes": 72
+  },
+  "horas_reglas": 38.67,
+  "horas_reales": 40.89,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.15,
+    "horas_reglas": 4.64
+   },
+   "armado_soldadura": {
+    "horas_reales": 17.48,
+    "horas_reglas": 15.47
+   },
+   "pulido": {
+    "horas_reales": 4.49,
+    "horas_reglas": 4.64
+   },
+   "pintura": {
+    "horas_reales": 4.39,
+    "horas_reglas": 4.64
+   },
+   "colocacion": {
+    "horas_reales": 9.38,
+    "horas_reglas": 9.28
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 138,
+   "calculo_id": 70,
+   "nro_item": 2,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 138",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 1.17,
+   "caracteristicas": {
+    "escalones": 24,
+    "tramos": 1,
+    "descansos": 0,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "tubo",
+    "pilares": 1,
+    "caracol": false
+   },
+   "peso_kg": 561.5,
+   "uniones": 92,
+   "n_cortes": 105
+  },
+  "horas_reglas": 65.56,
+  "horas_reales": 68.53,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 8.61,
+    "horas_reglas": 7.87
+   },
+   "armado_soldadura": {
+    "horas_reales": 27.14,
+    "horas_reglas": 26.22
+   },
+   "pulido": {
+    "horas_reales": 8.5,
+    "horas_reglas": 7.87
+   },
+   "pintura": {
+    "horas_reales": 8.23,
+    "horas_reglas": 7.87
+   },
+   "colocacion": {
+    "horas_reales": 16.05,
+    "horas_reglas": 15.73
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 139,
+   "calculo_id": 71,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 139",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.82,
+   "anclajes": 7,
+   "ancho_m": 1.23,
+   "caracteristicas": {
+    "escalones": 22,
+    "tramos": 2,
+    "descansos": 2,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "pnc",
+    "pilares": 4,
+    "caracol": false
+   },
+   "peso_kg": 484.1,
+   "uniones": 81,
+   "metros_perfil": 154.8,
+   "n_cortes": 76
+  },
+  "horas_reglas": 77.08,
+  "horas_reales": 99.95,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 140,
+   "calculo_id": 72,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 140",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 0.8,
+   "caracteristicas": {
+    "escalones": 21,
+    "tramos": 1,
+    "descansos": 1,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "pnc",
+    "pilares": 2,
+    "caracol": false
+   },
+   "peso_kg": 273.6,
+   "uniones": 60,
+   "metros_perfil": 78.8
+  },
+  "horas_reglas": 36.88,
+  "horas_reales": 34.97,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 141,
+   "calculo_id": 72,
+   "nro_item": 2,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 141",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 1.05,
+   "caracteristicas": {
+    "escalones": 18,
+    "tramos": 1,
+    "descansos": 0,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "plancha",
+    "pilares": 1,
+    "caracol": false
+   },
+   "peso_kg": 291.6,
+   "uniones": 47,
+   "metros_soldadura": 8.1
+  },
+  "horas_reglas": 35.74,
+  "horas_reales": 35.28,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 142,
+   "calculo_id": 73,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 142",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "ancho_m": 0.99,
+   "caracteristicas": {
+    "escalones": 22,
+    "tramos": 1,
+    "descansos": 1,
+    "tipo_escalones": "otro",
+    "tipo_zanca": "pnc",
+    "pilares": 0,
+    "caracol": false
+   },
+   "peso_kg": 366.2,
+   "uniones": 60,
+   "metros_perfil": 139.5,
+   "n_cortes": 70
+  },
+  "horas_reglas": 35.57,
+  "horas_reales": 36.9,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.06,
+    "horas_reglas": 4.27
+   },
+   "armado_soldadura": {
+    "horas_reales": 15.05,
+    "horas_reglas": 14.23
+   },
+   "pulido": {
+    "horas_reales": 4.69,
+    "horas_reglas": 4.27
+   },
+   "pintura": {
+    "horas_reales": 1.79,
+    "horas_reglas": 4.27
+   },
+   "colocacion": {
+    "horas_reales": 10.31,
+    "horas_reglas": 8.54
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 143,
+   "calculo_id": 73,
+   "nro_item": 2,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 143",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 2,
+   "ancho_m": 1.09,
+   "caracteristicas": {
+    "escalones": 23,
+    "tramos": 2,
+    "descansos": 1,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "pnc",
+    "pilares": 1,
+    "caracol": false
+   },
+   "peso_kg": 499.6,
+   "uniones": 71,
+   "metros_soldadura": 17.5
+  },
+  "horas_reglas": 41.32,
+  "horas_reales": 43.98,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 5.37,
+    "horas_reglas": 4.96
+   },
+   "armado_soldadura": {
+    "horas_reales": 20.97,
+    "horas_reglas": 16.53
+   },
+   "pulido": {
+    "horas_reales": 5.1,
+    "horas_reglas": 4.96
+   },
+   "pintura": {
+    "horas_reales": 1.76,
+    "horas_reglas": 4.96
+   },
+   "colocacion": {
+    "horas_reales": 10.78,
+    "horas_reglas": 9.92
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 144,
+   "calculo_id": 74,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 144",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "ancho_m": 1.07,
+   "caracteristicas": {
+    "escalones": 18,
+    "tramos": 2,
+    "descansos": 2,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "tubo",
+    "pilares": 4,
+    "caracol": false
+   },
+   "peso_kg": 320.8,
+   "uniones": 49,
+   "metros_perfil": 104.0,
+   "metros_soldadura": 13.1,
+   "n_cortes": 53
+  },
+  "horas_reglas": 39.79,
+  "horas_reales": 39.68,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 145,
+   "calculo_id": 75,
+   "nro_item": 1,
+   "tipo_trabajo": "escalera",
+   "nombre": "Escalera ficticio 145",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 1.06,
+   "caracteristicas": {
+    "escalones": 10,
+    "tramos": 1,
+    "descansos": 0,
+    "tipo_escalones": "chapa_labrada",
+    "tipo_zanca": "pnc",
+    "pilares": 0,
+    "caracol": false
+   },
+   "peso_kg": 146.5,
+   "uniones": 24,
+   "metros_perfil": 52.8,
+   "metros_soldadura": 5.8
+  },
+  "horas_reglas": 20.96,
+  "horas_reales": 21.56,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.51,
+    "horas_reglas": 2.52
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.29,
+    "horas_reglas": 8.38
+   },
+   "pulido": {
+    "horas_reales": 2.74,
+    "horas_reglas": 2.52
+   },
+   "pintura": {
+    "horas_reales": 2.39,
+    "horas_reglas": 2.52
+   },
+   "colocacion": {
+    "horas_reales": 5.63,
+    "horas_reglas": 5.03
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 146,
+   "calculo_id": 75,
+   "nro_item": 2,
+   "tipo_trabajo": "alero",
+   "nombre": "Alero ficticio 146",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 1.38,
+   "alto_m": 2.47,
+   "caracteristicas": {
+    "forma": "recto",
+    "apoyo": "columnas",
+    "cantidad_apoyos": 2
+   },
+   "peso_kg": 55.2,
+   "uniones": 12
+  },
+  "horas_reglas": 10.14,
+  "horas_reales": 12.18,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.15,
+    "horas_reglas": 1.22
+   },
+   "armado_soldadura": {
+    "horas_reales": 5.74,
+    "horas_reglas": 4.05
+   },
+   "pulido": {
+    "horas_reales": 1.55,
+    "horas_reglas": 1.22
+   },
+   "pintura": {
+    "horas_reales": 1.16,
+    "horas_reglas": 1.22
+   },
+   "colocacion": {
+    "horas_reales": 2.58,
+    "horas_reglas": 2.43
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 147,
+   "calculo_id": 76,
+   "nro_item": 1,
+   "tipo_trabajo": "alero",
+   "nombre": "Alero ficticio 147",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 1.05,
+   "alto_m": 3.89,
+   "caracteristicas": {
+    "forma": "curvo",
+    "apoyo": "mensulas",
+    "cantidad_apoyos": 3
+   },
+   "peso_kg": 72.3,
+   "uniones": 13,
+   "metros_perfil": 20.9,
+   "n_cortes": 14
+  },
+  "horas_reglas": 12.35,
+  "horas_reales": 15.71,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.94,
+    "horas_reglas": 1.95
+   },
+   "armado_soldadura": {
+    "horas_reales": 9.96,
+    "horas_reglas": 6.5
+   },
+   "pulido": {
+    "horas_reales": 1.82,
+    "horas_reglas": 1.95
+   },
+   "pintura": {
+    "horas_reales": 1.99,
+    "horas_reglas": 1.95
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 148,
+   "calculo_id": 76,
+   "nro_item": 2,
+   "tipo_trabajo": "alero",
+   "nombre": "Alero ficticio 148",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "ancho_m": 1.44,
+   "alto_m": 5.07,
+   "caracteristicas": {
+    "forma": "recto",
+    "apoyo": "columnas",
+    "cantidad_apoyos": 2
+   },
+   "peso_kg": 115.0,
+   "uniones": 25,
+   "metros_perfil": 45.5,
+   "n_cortes": 23
+  },
+  "horas_reglas": 17.14,
+  "horas_reales": 18.8,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 149,
+   "calculo_id": 77,
+   "nro_item": 1,
+   "tipo_trabajo": "alero",
+   "nombre": "Alero ficticio 149",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 1.04,
+   "alto_m": 6.9,
+   "caracteristicas": {
+    "forma": "recto",
+    "apoyo": "columnas",
+    "cantidad_apoyos": 2
+   },
+   "peso_kg": 121.0,
+   "uniones": 20,
+   "metros_perfil": 57.4,
+   "metros_soldadura": 4.0,
+   "n_cortes": 18
+  },
+  "horas_reglas": 21.99,
+  "horas_reales": 23.52,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.87,
+    "horas_reglas": 2.64
+   },
+   "armado_soldadura": {
+    "horas_reales": 10.54,
+    "horas_reglas": 8.8
+   },
+   "pulido": {
+    "horas_reales": 3.09,
+    "horas_reglas": 2.64
+   },
+   "pintura": {
+    "horas_reales": 1.35,
+    "horas_reglas": 2.64
+   },
+   "colocacion": {
+    "horas_reales": 5.67,
+    "horas_reglas": 5.28
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 150,
+   "calculo_id": 77,
+   "nro_item": 2,
+   "tipo_trabajo": "alero",
+   "nombre": "Alero ficticio 150",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "ancho_m": 0.86,
+   "alto_m": 5.01,
+   "caracteristicas": {
+    "forma": "recto",
+    "apoyo": "mensulas",
+    "cantidad_apoyos": 2
+   },
+   "peso_kg": 70.6,
+   "uniones": 12,
+   "metros_soldadura": 2.9
+  },
+  "horas_reglas": 11.76,
+  "horas_reales": 11.41,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.43,
+    "horas_reglas": 1.41
+   },
+   "armado_soldadura": {
+    "horas_reales": 4.42,
+    "horas_reglas": 4.7
+   },
+   "pulido": {
+    "horas_reales": 1.45,
+    "horas_reglas": 1.41
+   },
+   "pintura": {
+    "horas_reales": 1.39,
+    "horas_reglas": 1.41
+   },
+   "colocacion": {
+    "horas_reales": 2.72,
+    "horas_reglas": 2.82
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 151,
+   "calculo_id": 78,
+   "nro_item": 1,
+   "tipo_trabajo": "alero",
+   "nombre": "Alero ficticio 151",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "ancho_m": 0.94,
+   "alto_m": 4.24,
+   "caracteristicas": {
+    "forma": "recto",
+    "apoyo": "columnas",
+    "cantidad_apoyos": 2
+   },
+   "peso_kg": 57.2,
+   "uniones": 9,
+   "metros_perfil": 24.9
+  },
+  "horas_reglas": 14.53,
+  "horas_reales": 15.26,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.76,
+    "horas_reglas": 1.74
+   },
+   "armado_soldadura": {
+    "horas_reales": 6.16,
+    "horas_reglas": 5.81
+   },
+   "pulido": {
+    "horas_reales": 1.9,
+    "horas_reglas": 1.74
+   },
+   "pintura": {
+    "horas_reales": 1.87,
+    "horas_reglas": 1.74
+   },
+   "colocacion": {
+    "horas_reales": 3.57,
+    "horas_reglas": 3.49
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 152,
+   "calculo_id": 78,
+   "nro_item": 2,
+   "tipo_trabajo": "alero",
+   "nombre": "Alero ficticio 152",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "ancho_m": 0.92,
+   "alto_m": 3.7,
+   "caracteristicas": {
+    "forma": "recto",
+    "apoyo": "columnas",
+    "cantidad_apoyos": 2
+   },
+   "peso_kg": 57.8,
+   "uniones": 14,
+   "metros_soldadura": 3.9
+  },
+  "horas_reglas": 10.13,
+  "horas_reales": 10.27,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.3,
+    "horas_reglas": 1.22
+   },
+   "armado_soldadura": {
+    "horas_reales": 3.93,
+    "horas_reglas": 4.05
+   },
+   "pulido": {
+    "horas_reales": 1.23,
+    "horas_reglas": 1.22
+   },
+   "pintura": {
+    "horas_reales": 1.3,
+    "horas_reglas": 1.22
+   },
+   "colocacion": {
+    "horas_reales": 2.51,
+    "horas_reglas": 2.43
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 153,
+   "calculo_id": 79,
+   "nro_item": 1,
+   "tipo_trabajo": "alero",
+   "nombre": "Alero ficticio 153",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.35,
+   "anclajes": 8,
+   "ancho_m": 1.32,
+   "alto_m": 2.11,
+   "caracteristicas": {
+    "forma": "recto",
+    "apoyo": "mensulas",
+    "cantidad_apoyos": 3
+   },
+   "peso_kg": 53.4,
+   "uniones": 7,
+   "n_cortes": 8
+  },
+  "horas_reglas": 10.01,
+  "horas_reales": 12.68,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 154,
+   "calculo_id": 79,
+   "nro_item": 2,
+   "tipo_trabajo": "columna",
+   "nombre": "Columna ficticio 154",
+   "cantidad": 4,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 6,
+   "alto_m": 3.36,
+   "caracteristicas": {
+    "base": "placa"
+   },
+   "peso_kg": 178.0,
+   "uniones": 40,
+   "metros_perfil": 57.7,
+   "n_cortes": 43
+  },
+  "horas_reglas": 16.3,
+  "horas_reales": 20.67,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 155,
+   "calculo_id": 80,
+   "nro_item": 1,
+   "tipo_trabajo": "columna",
+   "nombre": "Columna ficticio 155",
+   "cantidad": 6,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "alto_m": 2.46,
+   "caracteristicas": {
+    "base": "empotrada"
+   },
+   "peso_kg": 190.6,
+   "uniones": 41,
+   "metros_soldadura": 12.2,
+   "n_cortes": 42
+  },
+  "horas_reglas": 18.06,
+  "horas_reales": 20.11,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 156,
+   "calculo_id": 80,
+   "nro_item": 2,
+   "tipo_trabajo": "columna",
+   "nombre": "Columna ficticio 156",
+   "cantidad": 4,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.29,
+   "anclajes": 2,
+   "alto_m": 3.39,
+   "caracteristicas": {
+    "base": "empotrada"
+   },
+   "peso_kg": 223.1,
+   "uniones": 32,
+   "metros_soldadura": 9.3
+  },
+  "horas_reglas": 16.42,
+  "horas_reales": 18.34,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 157,
+   "calculo_id": 80,
+   "nro_item": 3,
+   "tipo_trabajo": "columna",
+   "nombre": "Columna ficticio 157",
+   "cantidad": 8,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 2,
+   "alto_m": 3.32,
+   "caracteristicas": {
+    "base": "placa"
+   },
+   "peso_kg": 475.5,
+   "uniones": 115,
+   "metros_perfil": 171.4,
+   "n_cortes": 112
+  },
+  "horas_reglas": 29.07,
+  "horas_reales": 29.53,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 158,
+   "calculo_id": 81,
+   "nro_item": 1,
+   "tipo_trabajo": "columna",
+   "nombre": "Columna ficticio 158",
+   "cantidad": 8,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "alto_m": 2.2,
+   "caracteristicas": {
+    "base": "placa"
+   },
+   "peso_kg": 213.8,
+   "uniones": 39,
+   "metros_perfil": 56.4,
+   "n_cortes": 36
+  },
+  "horas_reglas": 27.6,
+  "horas_reales": 28.88,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 159,
+   "calculo_id": 81,
+   "nro_item": 2,
+   "tipo_trabajo": "columna",
+   "nombre": "Columna ficticio 159",
+   "cantidad": 4,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "alto_m": 3.29,
+   "caracteristicas": {
+    "base": "placa"
+   },
+   "peso_kg": 172.0,
+   "uniones": 28,
+   "metros_perfil": 60.6,
+   "metros_soldadura": 7.4
+  },
+  "horas_reglas": 16.03,
+  "horas_reales": 15.9,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.74,
+    "horas_reglas": 1.92
+   },
+   "armado_soldadura": {
+    "horas_reales": 6.62,
+    "horas_reglas": 6.41
+   },
+   "pulido": {
+    "horas_reales": 1.99,
+    "horas_reglas": 1.92
+   },
+   "pintura": {
+    "horas_reales": 1.85,
+    "horas_reglas": 1.92
+   },
+   "colocacion": {
+    "horas_reales": 3.7,
+    "horas_reglas": 3.85
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 160,
+   "calculo_id": 82,
+   "nro_item": 1,
+   "tipo_trabajo": "pergola",
+   "nombre": "Pergola ficticio 160",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 11,
+   "ancho_m": 3.01,
+   "alto_m": 5.65,
+   "caracteristicas": {
+    "columnas": 5,
+    "separacion_correas_m": 0.65,
+    "amurada_a_muro": false
+   },
+   "peso_kg": 167.3,
+   "uniones": 37,
+   "metros_soldadura": 10.3
+  },
+  "horas_reglas": 30.61,
+  "horas_reales": 30.14,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 161,
+   "calculo_id": 83,
+   "nro_item": 1,
+   "tipo_trabajo": "pergola",
+   "nombre": "Pergola ficticio 161",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.79,
+   "anclajes": 3,
+   "ancho_m": 4.52,
+   "alto_m": 5.53,
+   "caracteristicas": {
+    "columnas": 4,
+    "separacion_correas_m": 0.52,
+    "amurada_a_muro": true
+   },
+   "peso_kg": 279.5,
+   "uniones": 53,
+   "metros_soldadura": 8.4,
+   "n_cortes": 63
+  },
+  "horas_reglas": 46.49,
+  "horas_reales": 55.36,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 162,
+   "calculo_id": 83,
+   "nro_item": 2,
+   "tipo_trabajo": "pergola",
+   "nombre": "Pergola ficticio 162",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 9,
+   "ancho_m": 3.99,
+   "alto_m": 3.54,
+   "caracteristicas": {
+    "columnas": 6,
+    "separacion_correas_m": 0.49,
+    "amurada_a_muro": true
+   },
+   "peso_kg": 135.7,
+   "uniones": 33,
+   "metros_soldadura": 9.1
+  },
+  "horas_reglas": 33.19,
+  "horas_reales": 38.18,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 3.8,
+    "horas_reglas": 3.98
+   },
+   "armado_soldadura": {
+    "horas_reales": 17.19,
+    "horas_reglas": 13.27
+   },
+   "pulido": {
+    "horas_reales": 5.14,
+    "horas_reglas": 3.98
+   },
+   "pintura": {
+    "horas_reales": 3.95,
+    "horas_reglas": 3.98
+   },
+   "colocacion": {
+    "horas_reales": 8.1,
+    "horas_reglas": 7.96
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 163,
+   "calculo_id": 84,
+   "nro_item": 1,
+   "tipo_trabajo": "pergola",
+   "nombre": "Pergola ficticio 163",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 4,
+   "ancho_m": 3.39,
+   "alto_m": 5.5,
+   "caracteristicas": {
+    "columnas": 6,
+    "separacion_correas_m": 0.59,
+    "amurada_a_muro": false
+   },
+   "peso_kg": 236.8,
+   "uniones": 43,
+   "metros_perfil": 72.8
+  },
+  "horas_reglas": 33.97,
+  "horas_reales": 34.31,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 4.3,
+    "horas_reglas": 4.08
+   },
+   "armado_soldadura": {
+    "horas_reales": 13.5,
+    "horas_reglas": 13.59
+   },
+   "pulido": {
+    "horas_reales": 3.54,
+    "horas_reglas": 4.08
+   },
+   "pintura": {
+    "horas_reales": 3.94,
+    "horas_reglas": 4.08
+   },
+   "colocacion": {
+    "horas_reales": 9.03,
+    "horas_reglas": 8.15
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 164,
+   "calculo_id": 84,
+   "nro_item": 2,
+   "tipo_trabajo": "pergola",
+   "nombre": "Pergola ficticio 164",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 3.06,
+   "alto_m": 5.95,
+   "caracteristicas": {
+    "columnas": 6,
+    "separacion_correas_m": 0.61,
+    "amurada_a_muro": true
+   },
+   "peso_kg": 191.2,
+   "uniones": 43,
+   "metros_perfil": 53.6,
+   "metros_soldadura": 12.0
+  },
+  "horas_reglas": 39.31,
+  "horas_reales": 38.7,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 6.51,
+    "horas_reglas": 6.21
+   },
+   "armado_soldadura": {
+    "horas_reales": 21.54,
+    "horas_reglas": 20.69
+   },
+   "pulido": {
+    "horas_reales": 8.3,
+    "horas_reglas": 6.21
+   },
+   "pintura": {
+    "horas_reales": 2.35,
+    "horas_reglas": 6.21
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 165,
+   "calculo_id": 85,
+   "nro_item": 1,
+   "tipo_trabajo": "mesa",
+   "nombre": "Mesa ficticio 165",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 1.17,
+   "alto_m": 2.6,
+   "caracteristicas": {
+    "tapa_chapa": false,
+    "tipo_patas": "sueltas"
+   },
+   "peso_kg": 40.4,
+   "uniones": 9,
+   "metros_perfil": 10.2
+  },
+  "horas_reglas": 3.86,
+  "horas_reales": 4.27,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 0.47,
+    "horas_reglas": 0.46
+   },
+   "armado_soldadura": {
+    "horas_reales": 1.73,
+    "horas_reglas": 1.54
+   },
+   "pulido": {
+    "horas_reales": 0.6,
+    "horas_reglas": 0.46
+   },
+   "pintura": {
+    "horas_reales": 0.47,
+    "horas_reglas": 0.46
+   },
+   "colocacion": {
+    "horas_reales": 1.0,
+    "horas_reglas": 0.93
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 166,
+   "calculo_id": 85,
+   "nro_item": 2,
+   "tipo_trabajo": "mesa",
+   "nombre": "Mesa ficticio 166",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 0.88,
+   "alto_m": 1.91,
+   "caracteristicas": {
+    "tapa_chapa": true,
+    "tipo_patas": "marco"
+   },
+   "peso_kg": 18.3,
+   "uniones": 4,
+   "metros_perfil": 8.2,
+   "n_cortes": 4
+  },
+  "horas_reglas": 4.18,
+  "horas_reales": 4.06,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 167,
+   "calculo_id": 85,
+   "nro_item": 3,
+   "tipo_trabajo": "mesa",
+   "nombre": "Mesa ficticio 167",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 0.87,
+   "alto_m": 2.39,
+   "caracteristicas": {
+    "tapa_chapa": false,
+    "tipo_patas": "sueltas"
+   },
+   "peso_kg": 26.1,
+   "uniones": 5,
+   "metros_perfil": 7.2,
+   "metros_soldadura": 1.3,
+   "n_cortes": 5
+  },
+  "horas_reglas": 3.04,
+  "horas_reales": 2.88,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 168,
+   "calculo_id": 86,
+   "nro_item": 1,
+   "tipo_trabajo": "mesa",
+   "nombre": "Mesa ficticio 168",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [],
+   "lleva_colocacion": false,
+   "ancho_m": 1.17,
+   "alto_m": 2.09,
+   "caracteristicas": {
+    "tapa_chapa": false,
+    "tipo_patas": "sueltas"
+   },
+   "peso_kg": 28.8,
+   "uniones": 7,
+   "metros_perfil": 9.8,
+   "n_cortes": 7
+  },
+  "horas_reglas": 3.95,
+  "horas_reales": 4.06,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 169,
+   "calculo_id": 86,
+   "nro_item": 2,
+   "tipo_trabajo": "mesa",
+   "nombre": "Mesa ficticio 169",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 7,
+   "ancho_m": 0.88,
+   "alto_m": 2.54,
+   "caracteristicas": {
+    "tapa_chapa": true,
+    "tipo_patas": "sueltas"
+   },
+   "peso_kg": 27.3,
+   "uniones": 5,
+   "metros_soldadura": 1.4,
+   "n_cortes": 4
+  },
+  "horas_reglas": 4.74,
+  "horas_reales": 4.57,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 0.5,
+    "horas_reglas": 0.57
+   },
+   "armado_soldadura": {
+    "horas_reales": 1.82,
+    "horas_reglas": 1.89
+   },
+   "pulido": {
+    "horas_reales": 0.58,
+    "horas_reglas": 0.57
+   },
+   "pintura": {
+    "horas_reales": 0.58,
+    "horas_reglas": 0.57
+   },
+   "colocacion": {
+    "horas_reales": 1.09,
+    "horas_reglas": 1.14
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 170,
+   "calculo_id": 86,
+   "nro_item": 3,
+   "tipo_trabajo": "parrilla",
+   "nombre": "Parrilla ficticio 170",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 2.99,
+   "anclajes": 12,
+   "ancho_m": 1.09,
+   "alto_m": 0.73,
+   "caracteristicas": {
+    "mecanismo": "regulable",
+    "rejilla": "redondo",
+    "brasero": true
+   },
+   "peso_kg": 21.0,
+   "uniones": 4,
+   "metros_perfil": 8.0
+  },
+  "horas_reglas": 6.77,
+  "horas_reales": 7.6,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 0.86,
+    "horas_reglas": 0.81
+   },
+   "armado_soldadura": {
+    "horas_reales": 3.36,
+    "horas_reglas": 2.71
+   },
+   "pulido": {
+    "horas_reales": 0.82,
+    "horas_reglas": 0.81
+   },
+   "pintura": {
+    "horas_reales": 0.82,
+    "horas_reglas": 0.81
+   },
+   "colocacion": {
+    "horas_reales": 1.74,
+    "horas_reglas": 1.63
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 171,
+   "calculo_id": 87,
+   "nro_item": 1,
+   "tipo_trabajo": "parrilla",
+   "nombre": "Parrilla ficticio 171",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 2.61,
+   "anclajes": 11,
+   "ancho_m": 0.84,
+   "alto_m": 0.6,
+   "caracteristicas": {
+    "mecanismo": "fija",
+    "rejilla": "redondo",
+    "brasero": false
+   },
+   "peso_kg": 15.0,
+   "uniones": 4,
+   "metros_perfil": 5.4,
+   "n_cortes": 4
+  },
+  "horas_reglas": 5.02,
+  "horas_reales": 5.79,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 172,
+   "calculo_id": 88,
+   "nro_item": 1,
+   "tipo_trabajo": "parrilla",
+   "nombre": "Parrilla ficticio 172",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 0.85,
+   "alto_m": 0.75,
+   "caracteristicas": {
+    "mecanismo": "fija",
+    "rejilla": "angulo_v",
+    "brasero": true
+   },
+   "peso_kg": 19.7,
+   "uniones": 4,
+   "metros_perfil": 8.0,
+   "metros_soldadura": 0.8,
+   "n_cortes": 3
+  },
+  "horas_reglas": 4.95,
+  "horas_reales": 5.17,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 173,
+   "calculo_id": 88,
+   "nro_item": 2,
+   "tipo_trabajo": "parrilla",
+   "nombre": "Parrilla ficticio 173",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 12,
+   "ancho_m": 0.65,
+   "alto_m": 0.69,
+   "caracteristicas": {
+    "mecanismo": "malacate",
+    "rejilla": "angulo_v",
+    "brasero": true
+   },
+   "peso_kg": 13.6,
+   "uniones": 4,
+   "metros_perfil": 4.7,
+   "n_cortes": 3
+  },
+  "horas_reglas": 4.69,
+  "horas_reales": 5.24,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 0.54,
+    "horas_reglas": 0.56
+   },
+   "armado_soldadura": {
+    "horas_reales": 2.86,
+    "horas_reglas": 1.88
+   },
+   "pulido": {
+    "horas_reales": 0.59,
+    "horas_reglas": 0.56
+   },
+   "pintura": {
+    "horas_reales": 0.22,
+    "horas_reglas": 0.56
+   },
+   "colocacion": {
+    "horas_reales": 1.03,
+    "horas_reglas": 1.13
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 174,
+   "calculo_id": 88,
+   "nro_item": 3,
+   "tipo_trabajo": "reguera",
+   "nombre": "Reguera ficticio 174",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 3,
+   "ancho_m": 0.18,
+   "alto_m": 3.92,
+   "caracteristicas": {},
+   "peso_kg": 35.3,
+   "uniones": 6,
+   "metros_soldadura": 1.6,
+   "n_cortes": 6
+  },
+  "horas_reglas": 5.01,
+  "horas_reales": 4.98,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 175,
+   "calculo_id": 89,
+   "nro_item": 1,
+   "tipo_trabajo": "reguera",
+   "nombre": "Reguera ficticio 175",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.04,
+   "anclajes": 5,
+   "ancho_m": 0.29,
+   "alto_m": 13.1,
+   "caracteristicas": {},
+   "peso_kg": 138.5,
+   "uniones": 22,
+   "n_cortes": 24
+  },
+  "horas_reglas": 15.56,
+  "horas_reales": 16.41,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.95,
+    "horas_reglas": 1.87
+   },
+   "armado_soldadura": {
+    "horas_reales": 6.68,
+    "horas_reglas": 6.23
+   },
+   "pulido": {
+    "horas_reales": 2.39,
+    "horas_reglas": 1.87
+   },
+   "pintura": {
+    "horas_reales": 0.73,
+    "horas_reglas": 1.87
+   },
+   "colocacion": {
+    "horas_reales": 4.66,
+    "horas_reglas": 3.74
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 176,
+   "calculo_id": 89,
+   "nro_item": 2,
+   "tipo_trabajo": "reguera",
+   "nombre": "Reguera ficticio 176",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 8,
+   "ancho_m": 0.3,
+   "alto_m": 10.82,
+   "caracteristicas": {},
+   "peso_kg": 101.1,
+   "uniones": 21,
+   "metros_perfil": 46.0,
+   "metros_soldadura": 4.4,
+   "n_cortes": 23
+  },
+  "horas_reglas": 12.94,
+  "horas_reales": 12.93,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.49,
+    "horas_reglas": 1.55
+   },
+   "armado_soldadura": {
+    "horas_reales": 5.05,
+    "horas_reglas": 5.18
+   },
+   "pulido": {
+    "horas_reales": 1.47,
+    "horas_reglas": 1.55
+   },
+   "pintura": {
+    "horas_reales": 1.7,
+    "horas_reglas": 1.55
+   },
+   "colocacion": {
+    "horas_reales": 3.22,
+    "horas_reglas": 3.11
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 177,
+   "calculo_id": 90,
+   "nro_item": 1,
+   "tipo_trabajo": "reguera",
+   "nombre": "Reguera ficticio 177",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 2.58,
+   "anclajes": 11,
+   "ancho_m": 0.31,
+   "alto_m": 13.03,
+   "caracteristicas": {},
+   "peso_kg": 141.1,
+   "uniones": 32,
+   "metros_soldadura": 8.0,
+   "n_cortes": 32
+  },
+  "horas_reglas": 13.16,
+  "horas_reales": 13.9,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 178,
+   "calculo_id": 90,
+   "nro_item": 2,
+   "tipo_trabajo": "frente_parrillero",
+   "nombre": "Frente parrillero ficticio 178",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "anclajes": 2,
+   "ancho_m": 1.46,
+   "alto_m": 1.07,
+   "caracteristicas": {
+    "puertas": 1,
+    "movimiento_puertas": "batiente",
+    "tipo_hoja": "vidrio"
+   },
+   "peso_kg": 30.5,
+   "uniones": 5,
+   "metros_perfil": 7.9,
+   "metros_soldadura": 0.9,
+   "n_cortes": 4
+  },
+  "horas_reglas": 11.31,
+  "horas_reales": 12.41,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.32,
+    "horas_reglas": 1.29
+   },
+   "armado_soldadura": {
+    "horas_reales": 5.21,
+    "horas_reglas": 4.31
+   },
+   "pulido": {
+    "horas_reales": 1.42,
+    "horas_reglas": 1.29
+   },
+   "pintura": {
+    "horas_reales": 1.22,
+    "horas_reglas": 1.29
+   },
+   "colocacion": {
+    "horas_reales": 2.64,
+    "horas_reglas": 2.59
+   },
+   "herrajes": {
+    "horas_reales": 0.6,
+    "horas_reglas": 0.54
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 179,
+   "calculo_id": 91,
+   "nro_item": 1,
+   "tipo_trabajo": "frente_parrillero",
+   "nombre": "Frente parrillero ficticio 179",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.65,
+   "anclajes": 2,
+   "ancho_m": 1.62,
+   "alto_m": 1.55,
+   "caracteristicas": {
+    "puertas": 2,
+    "movimiento_puertas": "batiente",
+    "tipo_hoja": "chapa"
+   },
+   "peso_kg": 51.0,
+   "uniones": 12,
+   "metros_perfil": 13.0,
+   "metros_soldadura": 2.7
+  },
+  "horas_reglas": 17.55,
+  "horas_reales": 17.59,
+  "registro_completo": true,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.2,
+    "horas_reglas": 2.27
+   },
+   "armado_soldadura": {
+    "horas_reales": 7.06,
+    "horas_reglas": 7.55
+   },
+   "pulido": {
+    "horas_reales": 2.0,
+    "horas_reglas": 2.27
+   },
+   "colocacion": {
+    "horas_reales": 5.32,
+    "horas_reglas": 4.53
+   },
+   "herrajes": {
+    "horas_reales": 1.01,
+    "horas_reglas": 0.94
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 180,
+   "calculo_id": 91,
+   "nro_item": 2,
+   "tipo_trabajo": "frente_parrillero",
+   "nombre": "Frente parrillero ficticio 180",
+   "cantidad": 1,
+   "complejidad": 1,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "puntos",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.87,
+   "anclajes": 7,
+   "ancho_m": 1.58,
+   "alto_m": 1.51,
+   "caracteristicas": {
+    "puertas": 2,
+    "movimiento_puertas": "corrediza",
+    "tipo_hoja": "chapa"
+   },
+   "peso_kg": 38.7,
+   "uniones": 5,
+   "metros_perfil": 15.6,
+   "metros_soldadura": 1.3,
+   "n_cortes": 4
+  },
+  "horas_reglas": 14.39,
+  "horas_reales": 15.82,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 181,
+   "calculo_id": 91,
+   "nro_item": 3,
+   "tipo_trabajo": "chimenea",
+   "nombre": "Chimenea ficticio 181",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "galvanizado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 2.75,
+   "anclajes": 9,
+   "alto_m": 4.44,
+   "caracteristicas": {
+    "tipo_chimenea": "conducto",
+    "material": "inoxidable",
+    "codos": 0,
+    "sombrerete": true
+   },
+   "peso_kg": 28.6,
+   "uniones": 4,
+   "metros_perfil": 7.5,
+   "metros_soldadura": 0.7
+  },
+  "horas_reglas": 8.66,
+  "horas_reales": 8.89,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 1.14,
+    "horas_reglas": 1.04
+   },
+   "armado_soldadura": {
+    "horas_reales": 4.39,
+    "horas_reglas": 3.46
+   },
+   "pulido": {
+    "horas_reales": 1.01,
+    "horas_reglas": 1.04
+   },
+   "pintura": {
+    "horas_reales": 0.38,
+    "horas_reglas": 1.04
+   },
+   "colocacion": {
+    "horas_reales": 1.97,
+    "horas_reglas": 2.08
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 182,
+   "calculo_id": 92,
+   "nro_item": 1,
+   "tipo_trabajo": "chimenea",
+   "nombre": "Chimenea ficticio 182",
+   "cantidad": 1,
+   "complejidad": 3,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "sin_terminacion",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 5,
+   "alto_m": 4.94,
+   "caracteristicas": {
+    "tipo_chimenea": "conducto",
+    "material": "chapa_negra",
+    "codos": 0,
+    "sombrerete": true
+   },
+   "peso_kg": 34.3,
+   "uniones": 6,
+   "n_cortes": 6
+  },
+  "horas_reglas": 12.23,
+  "horas_reales": 11.51,
+  "registro_completo": false,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "armado_soldadura": {
+    "horas_reales": 6.16,
+    "horas_reglas": 5.56
+   },
+   "pulido": {
+    "horas_reales": 1.83,
+    "horas_reglas": 1.67
+   },
+   "colocacion": {
+    "horas_reales": 3.52,
+    "horas_reglas": 3.34
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 183,
+   "calculo_id": 92,
+   "nro_item": 2,
+   "tipo_trabajo": "chimenea",
+   "nombre": "Chimenea ficticio 183",
+   "cantidad": 1,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "galvanizado_afuera",
+   "tercerizado": [
+    "corte_perforado",
+    "galvanizado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 3.45,
+   "anclajes": 5,
+   "alto_m": 5.72,
+   "caracteristicas": {
+    "tipo_chimenea": "conducto",
+    "material": "chapa_negra",
+    "codos": 1,
+    "sombrerete": false
+   },
+   "peso_kg": 48.1,
+   "uniones": 7
+  },
+  "horas_reglas": 11.38,
+  "horas_reales": 12.94,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 184,
+   "calculo_id": 92,
+   "nro_item": 3,
+   "tipo_trabajo": "rejilla",
+   "nombre": "Rejilla ficticio 184",
+   "cantidad": 10,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.76,
+   "anclajes": 8,
+   "ancho_m": 0.38,
+   "alto_m": 0.61,
+   "caracteristicas": {},
+   "peso_kg": 47.4,
+   "uniones": 7,
+   "metros_soldadura": 1.9,
+   "n_cortes": 5
+  },
+  "horas_reglas": 22.55,
+  "horas_reales": 26.08,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true
+ },
+ {
+  "item": {
+   "id": 185,
+   "calculo_id": 93,
+   "nro_item": 1,
+   "tipo_trabajo": "rejilla",
+   "nombre": "Rejilla ficticio 185",
+   "cantidad": 10,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [],
+   "lleva_colocacion": true,
+   "altura_colocacion_m": 4.15,
+   "anclajes": 8,
+   "ancho_m": 0.34,
+   "alto_m": 0.76,
+   "caracteristicas": {},
+   "peso_kg": 56.3,
+   "uniones": 10
+  },
+  "horas_reglas": 22.55,
+  "horas_reales": 23.64,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 2.57,
+    "horas_reglas": 2.71
+   },
+   "armado_soldadura": {
+    "horas_reales": 8.81,
+    "horas_reglas": 9.02
+   },
+   "pulido": {
+    "horas_reales": 2.87,
+    "horas_reglas": 2.71
+   },
+   "pintura": {
+    "horas_reales": 2.84,
+    "horas_reglas": 2.71
+   },
+   "colocacion": {
+    "horas_reales": 6.55,
+    "horas_reglas": 5.41
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 186,
+   "calculo_id": 93,
+   "nro_item": 2,
+   "tipo_trabajo": "rejilla",
+   "nombre": "Rejilla ficticio 186",
+   "cantidad": 4,
+   "complejidad": 1,
+   "proceso_soldadura": "tig",
+   "tipo_cordon": "todo_el_contorno",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "plegado"
+   ],
+   "lleva_colocacion": false,
+   "ancho_m": 0.56,
+   "alto_m": 0.54,
+   "caracteristicas": {},
+   "peso_kg": 31.3,
+   "uniones": 4,
+   "metros_perfil": 12.2,
+   "n_cortes": 3
+  },
+  "horas_reglas": 8.81,
+  "horas_reales": 10.66,
+  "registro_completo": false,
+  "es_medido": false,
+  "ficticio": true,
+  "por_tarea": {
+   "armado_soldadura": {
+    "horas_reales": 7.15,
+    "horas_reglas": 4.64
+   },
+   "pulido": {
+    "horas_reales": 2.04,
+    "horas_reglas": 1.39
+   },
+   "pintura": {
+    "horas_reales": 1.47,
+    "horas_reglas": 1.39
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 187,
+   "calculo_id": 93,
+   "nro_item": 3,
+   "tipo_trabajo": "banco",
+   "nombre": "Banco ficticio 187",
+   "cantidad": 4,
+   "complejidad": 2,
+   "proceso_soldadura": "mig",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido_esmalte",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 10,
+   "ancho_m": 0.55,
+   "alto_m": 1.75,
+   "caracteristicas": {},
+   "peso_kg": 45.4,
+   "uniones": 10,
+   "metros_perfil": 17.5,
+   "metros_soldadura": 1.6,
+   "n_cortes": 9
+  },
+  "horas_reglas": 5.51,
+  "horas_reales": 5.72,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 0.71,
+    "horas_reglas": 0.66
+   },
+   "armado_soldadura": {
+    "horas_reales": 2.36,
+    "horas_reglas": 2.2
+   },
+   "pulido": {
+    "horas_reales": 0.6,
+    "horas_reglas": 0.66
+   },
+   "pintura": {
+    "horas_reales": 0.71,
+    "horas_reglas": 0.66
+   },
+   "colocacion": {
+    "horas_reales": 1.34,
+    "horas_reglas": 1.32
+   }
+  }
+ },
+ {
+  "item": {
+   "id": 188,
+   "calculo_id": 94,
+   "nro_item": 1,
+   "tipo_trabajo": "banco",
+   "nombre": "Banco ficticio 188",
+   "cantidad": 2,
+   "complejidad": 2,
+   "proceso_soldadura": "electrodo",
+   "tipo_cordon": "cordon_continuo",
+   "terminacion": "antioxido",
+   "tercerizado": [
+    "corte_perforado",
+    "plegado"
+   ],
+   "lleva_colocacion": true,
+   "anclajes": 2,
+   "ancho_m": 0.46,
+   "alto_m": 1.8,
+   "caracteristicas": {},
+   "peso_kg": 18.5,
+   "uniones": 4,
+   "metros_perfil": 4.9,
+   "metros_soldadura": 0.6,
+   "n_cortes": 4
+  },
+  "horas_reglas": 3.06,
+  "horas_reales": 3.13,
+  "registro_completo": true,
+  "es_medido": true,
+  "ficticio": true,
+  "por_tarea": {
+   "corte": {
+    "horas_reales": 0.39,
+    "horas_reglas": 0.37
+   },
+   "armado_soldadura": {
+    "horas_reales": 1.28,
+    "horas_reglas": 1.22
+   },
+   "pulido": {
+    "horas_reales": 0.35,
+    "horas_reglas": 0.37
+   },
+   "pintura": {
+    "horas_reales": 0.35,
+    "horas_reglas": 0.37
+   },
+   "colocacion": {
+    "horas_reales": 0.76,
+    "horas_reglas": 0.73
+   }
+  }
+ }
+]

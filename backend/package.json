@@ -1,0 +1,13 @@
+{
+  "name": "delmonte-backend",
+  "private": true,
+  "description": "Atajos npm para el backend en Python. Todo lo hace uv por detrás.",
+  "scripts": {
+    "postinstall": "uv sync",
+    "start": "uv run fastapi dev app/main.py",
+    "db": "docker compose -f ../docker-compose.yml up -d db",
+    "migrate": "uv run alembic upgrade head",
+    "test": "uv run pytest",
+    "lint": "uv run ruff check . --fix && uv run ruff format ."
+  }
+}

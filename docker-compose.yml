@@ -1,0 +1,105 @@
+# Levanta todo el sistema: base + almacenamiento + backend + módulo determinista + módulo de IA.
+# Desde la raíz del repo: docker compose up -d --build  (o npm run up)
+#
+# Los valores por defecto son solo para desarrollo. Para cambiarlos, copiar .env.example a .env.
+
+x-jwt: &jwt
+  # El backend firma los tokens y el módulo determinista los valida: los dos usan el mismo secreto.
+  JWT_SECRETO: ${JWT_SECRETO:-clave-de-desarrollo-local-no-usar-en-produccion-0123456789}
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: delmonte
+      POSTGRES_PASSWORD: delmonte
+      POSTGRES_DB: delmonte
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U delmonte"]
+      interval: 3s
+      retries: 20
+
+  # Almacenamiento compatible con S3 (fork mantenido de MinIO) para los archivos adjuntos.
+  minio:
+    image: pgsty/silo:RELEASE.2026-12-16T00-00-00Z
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${AWS_ACCESS_KEY_ID:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${AWS_SECRET_ACCESS_KEY:-minioadmin}
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+
+  minio-init:
+    image: pgsty/silo:RELEASE.2026-12-16T00-00-00Z
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >-
+        until mcli alias set local http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD" && mcli mb --ignore-existing "local/$$S3_BUCKET"; do echo "MinIO todavía no está listo; reintentando en 2 segundos"; sleep 2; done
+    environment:
+      MINIO_ROOT_USER: ${AWS_ACCESS_KEY_ID:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${AWS_SECRET_ACCESS_KEY:-minioadmin}
+      S3_BUCKET: ${S3_BUCKET:-delmonte}
+    depends_on:
+      minio: { condition: service_started }
+
+  # Módulo determinista: horas por reglas de tiempo. Solo lee la base.
+  determinista:
+    build: ./calculation-core
+    environment:
+      <<: *jwt
+      DATABASE_URL: postgresql+psycopg://delmonte:delmonte@db:5432/delmonte
+    ports: ["8001:8001"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  # Módulo de IA (k-NN): factor de analogía con obras parecidas ya terminadas. Solo lee la base.
+  ia:
+    build: ./ai-prediction-core
+    environment:
+      DATABASE_URL: postgresql+psycopg://delmonte:delmonte@db:5432/delmonte
+    ports: ["8002:8002"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  # Aplica las migraciones de Alembic (tablas, catálogos y reglas iniciales) y termina.
+  migrate:
+    build: ./backend
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://delmonte:delmonte@db:5432/delmonte
+      ALMACENAMIENTO_FIRMA_SECRETO: ${ALMACENAMIENTO_FIRMA_SECRETO:-clave-solo-para-desarrollo}
+    depends_on:
+      db: { condition: service_healthy }
+
+  api:
+    build: ./backend
+    environment:
+      <<: *jwt
+      DATABASE_URL: postgresql+psycopg://delmonte:delmonte@db:5432/delmonte
+      MODULO_DETERMINISTA_URL: http://determinista:8001
+      MODULO_IA_URL: http://ia:8002
+      ALMACENAMIENTO_PROVEEDOR: ${ALMACENAMIENTO_PROVEEDOR:-s3}
+      ALMACENAMIENTO_FIRMA_SECRETO: ${ALMACENAMIENTO_FIRMA_SECRETO:-clave-solo-para-desarrollo}
+      ALMACENAMIENTO_URL_TTL_SEGUNDOS: ${ALMACENAMIENTO_URL_TTL_SEGUNDOS:-300}
+      ALMACENAMIENTO_MAX_BYTES: ${ALMACENAMIENTO_MAX_BYTES:-26214400}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-minioadmin}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-minioadmin}
+      AWS_ENDPOINT_URL_S3: http://minio:9000
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      S3_BUCKET: ${S3_BUCKET:-delmonte}
+      S3_FORCE_PATH_STYLE: ${S3_FORCE_PATH_STYLE:-true}
+    ports: ["8000:8000"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      determinista: { condition: service_started }
+      ia: { condition: service_started }
+      minio-init: { condition: service_completed_successfully }
+
+volumes:
+  pgdata:
+  minio_data:

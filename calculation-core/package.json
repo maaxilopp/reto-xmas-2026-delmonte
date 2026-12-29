@@ -1,0 +1,11 @@
+{
+  "name": "delmonte-calculation-core",
+  "private": true,
+  "description": "Atajos npm para el módulo determinista en Python. Todo lo hace uv por detrás.",
+  "scripts": {
+    "postinstall": "uv sync",
+    "start": "uv run fastapi dev app/main.py --port 8001",
+    "test": "uv run pytest",
+    "lint": "uv run ruff check . --fix && uv run ruff format ."
+  }
+}

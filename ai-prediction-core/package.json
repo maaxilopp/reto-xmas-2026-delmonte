@@ -1,0 +1,13 @@
+{
+  "name": "delmonte-ai-prediction-core",
+  "private": true,
+  "description": "Atajos npm para el módulo de IA en Python. Todo lo hace uv por detrás.",
+  "scripts": {
+    "postinstall": "uv sync",
+    "start": "uv run fastapi dev app/main.py --port 8002",
+    "test": "uv run pytest",
+    "lint": "uv run ruff check . --fix && uv run ruff format .",
+    "evaluar": "uv run python -m app.evaluacion.evaluar",
+    "ficticios": "uv run python -m app.evaluacion.sinteticos"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "reto-xmas-2026-delmonte",
+  "private": true,
+  "description": "Atajos npm para levantar el sistema completo con Docker. Cada servicio tiene los suyos en su carpeta.",
+  "scripts": {
+    "up": "docker compose up -d --build",
+    "down": "docker compose down",
+    "reset": "docker compose down -v",
+    "ps": "docker compose ps",
+    "logs": "docker compose logs -f",
+    "demo": "docker compose exec api python -m app.datos_demo",
+    "usuario": "docker compose exec api python -m app.crear_usuario"
+  }
+}

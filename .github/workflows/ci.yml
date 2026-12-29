@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: ${{ matrix.servicio }} (Ruff + Pytest)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        servicio: [backend, calculation-core, ai-prediction-core]
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: delmonte
+          POSTGRES_PASSWORD: delmonte
+          POSTGRES_DB: delmonte
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U delmonte"
+          --health-interval 3s
+          --health-retries 20
+
+    env:
+      DATABASE_URL: postgresql+psycopg://delmonte:delmonte@localhost:5432/delmonte
+      ALMACENAMIENTO_FIRMA_SECRETO: clave-solo-para-la-ci
+
+    defaults:
+      run:
+        working-directory: ${{ matrix.servicio }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: ${{ matrix.servicio }}/.python-version
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Instalar dependencias
+        run: uv sync --locked
+
+      - name: Ruff
+        run: uv run --locked ruff check .
+
+      - name: Migraciones (solo backend)
+        if: matrix.servicio == 'backend'
+        run: uv run --locked alembic upgrade head
+
+      - name: Pytest
+        run: uv run --locked pytest
