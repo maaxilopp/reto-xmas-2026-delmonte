@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Imagen de ejemplo para el servidor simulado: un portón de barrotes. -->
+  <rect width="400" height="300" fill="#BFC6CC"/>
+  <rect y="230" width="400" height="70" fill="#9C968B"/>
+  <g stroke="#3C4248" stroke-width="6" fill="none">
+    <rect x="60" y="70" width="280" height="160"/>
+    <path d="M60 110h280M60 190h280"/>
+    <path d="M95 70v160M130 70v160M165 70v160M200 70v160M235 70v160M270 70v160M305 70v160"/>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-# Levanta todo el sistema: base + almacenamiento + backend + módulo determinista + módulo de IA.
+# Levanta todo el sistema: base + almacenamiento + backend + módulo determinista + módulo de IA + frontend.
 # Desde la raíz del repo: docker compose up -d --build  (o npm run up)
 #
 # Los valores por defecto son solo para desarrollo. Para cambiarlos, copiar .env.example a .env.
@@ -99,6 +99,13 @@ services:
       determinista: { condition: service_started }
       ia: { condition: service_started }
       minio-init: { condition: service_completed_successfully }
+
+  # Frontend: la app web, servida con nginx. Reenvía /api al backend.
+  web:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on:
+      api: { condition: service_started }
 
 volumes:
   pgdata:

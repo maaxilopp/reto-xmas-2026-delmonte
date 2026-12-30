@@ -6,6 +6,9 @@ Proyecto del Reto Xmas de la Universidad Católica del Uruguay - Diciembre de 20
 
 ## Tecnologías
 
+![React](https://img.shields.io/badge/React-B7E3FF?logo=react&logoColor=black)
+![React Router](https://img.shields.io/badge/React_Router-FFC1DC?logo=reactrouter&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-D9C8FF?logo=vite&logoColor=black)
 ![Python](https://img.shields.io/badge/Python_3.13-FFD966?logo=python&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-C1F0D0?logo=fastapi&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-B7E3FF?logo=postgresql&logoColor=black)
@@ -14,6 +17,7 @@ Proyecto del Reto Xmas de la Universidad Católica del Uruguay - Diciembre de 20
 ![Pydantic](https://img.shields.io/badge/Pydantic-FFD1B3?logo=pydantic&logoColor=black)
 ![MinIO](https://img.shields.io/badge/MinIO_(S3)-FFC1DC?logo=minio&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker_Compose-B7E3FF?logo=docker&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-C1F0D0?logo=nginx&logoColor=black)
 ![uv](https://img.shields.io/badge/uv-D9C8FF?logo=uv&logoColor=black)
 ![Pytest](https://img.shields.io/badge/pytest-FFD1B3?logo=pytest&logoColor=black)
 
@@ -21,22 +25,29 @@ Proyecto del Reto Xmas de la Universidad Católica del Uruguay - Diciembre de 20
 
 La herrería hace trabajos a medida (portones, rejas, escaleras, barandas, aleros) y el cuello de botella de su trabajo es el presupuesto: las horas de mano de obra de cada obra las estimaba el dueño por experiencia. El objetivo del sistema es estimarlas de forma transparente, explicando de dónde sale cada hora, para que esa tarea se pueda delegar en la persona que cotiza los materiales.
 
-El sistema está dividido en tres servicios que se comunican por HTTP:
+El sistema es una aplicación web y tres servicios que se comunican por HTTP:
 
 ```
-Front ──► Backend (:8000) ──► Módulo determinista (:8001): horas por reglas de tiempo
-              ├──► Módulo de IA (:8002): corrección k-NN con obras parecidas
-              ├──► PostgreSQL
-              └──► Almacenamiento S3 (archivos adjuntos)
+Frontend (:8080) ──► Backend (:8000) ──► Módulo determinista (:8001): horas por reglas de tiempo
+                         ├──► Módulo de IA (:8002): corrección k-NN con obras parecidas
+                         ├──► PostgreSQL
+                         └──► Almacenamiento S3 (fotos y archivos adjuntos)
 ```
 
 | Servicio                 | Carpeta               | Responsabilidad                                                                 |
 | ------------------------ | --------------------- | ------------------------------------------------------------------------------- |
+| **Frontend**             | `frontend/`           | La aplicación web "Calculadora de horas" que usa la oficina de la herrería       |
 | **Backend**              | `backend/`            | Punto de entrada: usuarios, cálculos, ítems, materiales, reglas, flujo y base de datos |
 | **Módulo determinista**  | `calculation-core/`   | Calcula las horas por reglas. No guarda nada: con las mismas entradas devuelve siempre lo mismo |
 | **Módulo de IA**         | `ai-prediction-core/` | Devuelve un factor de corrección mirando cómo les fue a las reglas en obras parecidas |
 
-El frontend no forma parte de este repositorio: consume la API del backend.
+La carpeta `frontend/` tiene la versión compilada de la aplicación web, servida con nginx; su código fuente está en un repositorio aparte del equipo de frontend (ver [`frontend/README.md`](frontend/README.md)).
+
+### Capturas
+
+| Cálculos | Detalle de un cálculo | Post obra |
+| -------- | --------------------- | --------- |
+| ![Lista de cálculos](docs/capturas/calculos.png) | ![Horas estimadas por ítem, tarea y rol](docs/capturas/detalle-calculo.png) | ![Registro de avances de una obra](docs/capturas/post-obra.png) |
 
 ### Funcionalidades
 
@@ -45,6 +56,7 @@ El frontend no forma parte de este repositorio: consume la API del backend.
 - **Corrección con k-NN:** si hay al menos 3 obras terminadas del mismo tipo, el módulo de IA ajusta las horas de las reglas con lo que pasó en las obras más parecidas, tarea por tarea. Si no hay con qué comparar, se queda con las reglas y avisa por qué.
 - **Flujo de la cotización:** en cotización, aprobado, en curso, terminado o rechazado. Se puede ajustar a mano el total de horas dejando el motivo.
 - **Horas reales:** al terminar la obra se registran las horas reales por tarea y rol, y se calcula el desvío contra lo estimado.
+- **Post obra:** desde la app se registran los avances de una obra en curso con audio, fotos o carga manual de horas.
 - **Registro por audio:** el navegador transcribe un audio del taller y el backend saca de ese texto las tareas, roles y horas, que se confirman en pantalla antes de guardarse.
 - **Obras históricas:** importar obras anteriores y estimarlas con las reglas de hoy, que es lo que usa el k-NN para comparar.
 - **Catálogos:** materiales con precio y peso por metro, reglas de tiempo, tipos de trabajo, subcategorías, tareas y roles.
@@ -65,6 +77,8 @@ El contexto del cliente y las decisiones del módulo de IA están en [`ai-predic
 
 | Carpeta                         | Contenido                                                                          |
 | ------------------------------- | ---------------------------------------------------------------------------------- |
+| `frontend/`                     | App web compilada, configuración de nginx y su Dockerfile                           |
+| `docs/capturas/`                | Capturas de la aplicación                                                           |
 | `backend/app/`                  | API principal: endpoints, casos de uso, modelos de la base y clientes de los módulos |
 | `backend/alembic/`              | Migraciones de la base, con los catálogos y reglas iniciales                        |
 | `backend/tests/`                | Tests del backend, incluidos flujos completos contra PostgreSQL                     |
@@ -97,6 +111,7 @@ O con el atajo `npm run up`. La primera vez tarda unos minutos en construir las 
 
 | Servicio            | URL                                 |
 | ------------------- | ----------------------------------- |
+| **Aplicación web**  | **http://localhost:8080**           |
 | Backend (Swagger)   | http://localhost:8000/api/v1/docs   |
 | Módulo determinista | http://localhost:8001/docs          |
 | Módulo de IA        | http://localhost:8002/docs          |
@@ -118,7 +133,11 @@ Sin Node: `docker compose exec api python -m app.datos_demo` y `docker compose e
 
 Los datos de ejemplo usan la cédula `12345672`. Para entrar con ella, correr `npm run usuario` con esa cédula y elegir una contraseña.
 
-### 3. Probar la API
+### 3. Usar la aplicación
+
+Entrar a http://localhost:8080 con la cédula y la contraseña del paso 2. Desde ahí se pueden ver los cálculos de ejemplo, armar uno nuevo con sus ítems y ver cuántas horas estima el sistema por ítem, y registrar las horas reales de las obras en curso en *Post obra*.
+
+### 4. Probar la API directamente
 
 1. En http://localhost:8000/api/v1/docs, `POST /api/v1/auth/login` con `{"cedula": "...", "password": "..."}`.
 2. Copiar el `access_token`, apretar **Authorize** y pegarlo.
@@ -126,7 +145,7 @@ Los datos de ejemplo usan la cédula `12345672`. Para entrar con ella, correr `n
 
 El módulo de IA se puede probar solo: en http://localhost:8002/docs, `POST /api/v1/factor-analogia` con el contenido de `ai-prediction-core/datos/ejemplo_pedido.json`.
 
-### 4. Apagar
+### 5. Apagar
 
 ```bash
 docker compose down      # npm run down
